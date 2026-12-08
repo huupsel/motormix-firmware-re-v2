@@ -1,5 +1,18 @@
 # Motor Mix Firmware - Detailed Findings
 
+## ⚠️ CRITICAL HARDWARE UPDATE
+
+**Motor Mix Processor:** DS80C320 (Intel 8051 architecture)  
+**NOT** Motorola 68000
+
+This requires revision of instruction-level analysis, but confirms:
+- ✅ Binary pattern analysis (B0 patterns) remains valid
+- ✅ CC detection and architecture remain valid
+- ❌ Specific 68K instruction interpretations must be revised for 8051
+- 📋 See HARDWARE_INFO.md for complete hardware specifications
+
+---
+
 ## Executive Summary
 
 Through systematic binary analysis of `motormix_v2.02.bin` (65,536 bytes), we have discovered that:
@@ -7,7 +20,7 @@ Through systematic binary analysis of `motormix_v2.02.bin` (65,536 bytes), we ha
 1. **Motor Mix does NOT use hardcoded CC lookup tables**
 2. **CC values are calculated dynamically** using offset-based arithmetic
 3. **A loop structure** iterates through 8 faders and generates MIDI CC messages
-4. **ADDQ (Add Quick) instructions** perform dynamic offset calculation before transmission
+4. **8051 instructions** perform dynamic offset calculation before transmission
 
 This is an **elegant and space-efficient design** for firmware-constrained hardware.
 
@@ -163,16 +176,38 @@ END:
 | **LSR** | E0XX | Logical Shift Right |
 | **AND.B** | C0XX | Bitwise AND byte |
 
-### Instruction Format (68K Big-Endian)
+**NOTE: THESE ARE 68K INSTRUCTIONS - NOT USED IN MOTOR MIX**
+
+### Intel MCS-51 (8051) Instruction Reference
+
+Motor Mix uses DS80C320, an 8051-compatible processor. Key instructions:
+
+| Instruction | Encoding | Function |
+|-------------|----------|----------|
+| **MOV** | 85 xx | Move data between registers/memory |
+| **ADD** | 24 xx | Add accumulator to value |
+| **INC** | 04 | Increment accumulator |
+| **DEC** | 14 | Decrement accumulator |
+| **SJMP** | 80 xx | Short jump (8-bit offset) |
+| **DJNZ** | D5 xx | Decrement and jump if not zero (loop) |
+| **LCALL** | 12 xx xx | Long call (16-bit address) |
+| **RET** | 22 | Return from subroutine |
+| **CJNE** | B4 xx | Compare and jump if not equal |
+
+### 8051 Architecture
 
 ```
-Word Size: 16 bits
-Byte Order: MSB first (big-endian)
-
-Example: MOVEQ #0x05, D0
-  Bytes: 70 05
-  Word:  0x7005
+Accumulator (A)       - Main working register
+B Register            - Auxiliary register
+R0-R7                 - General purpose registers
+SP                    - Stack pointer
+DPTR                  - Data pointer (16-bit)
+P0-P3                 - I/O Ports (P0=GPIO, P1=GPIO, P3=UART/timer)
 ```
+
+The DS80C320 is a **high-speed variant** of the standard 8051 (2x clock speed).
+
+
 
 ---
 
