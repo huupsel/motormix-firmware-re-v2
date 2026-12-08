@@ -22,7 +22,18 @@ This is excellent news:
 
 ## Protocol Specification
 
-### SysEx Message Format
+### Two Display Commands
+
+Motor Mix LCD supports **TWO distinct SysEx commands**:
+
+| Command | 0x10 | 0x11 |
+|---------|------|------|
+| Purpose | Text Display | Graphics/Rotary Pointer |
+| Data | 40 ASCII characters | Channel graphics (8 channels) |
+| Rows | Full row (40 chars) | Per-channel visualization |
+| Update | ~10-30 Hz | ~10-30 Hz |
+
+### SysEx Message Format - Command 10 (Text)
 
 ```
 F0 00-01-0F 00-11-00 10 ADDRESS V0 V1 V2 ... VN F7
@@ -32,6 +43,21 @@ F0 00-01-0F 00-11-00 10 ADDRESS V0 V1 V2 ... VN F7
 │  │                 └──────────────── Motor Mix subcommand
 │  └────────────────────────────────── Elektron ID (00-01-0F)
 └──────────────────────────────────── SysEx start
+
+F7 = SysEx end
+```
+
+### SysEx Message Format - Command 11 (Graphics)
+
+```
+F0 00-01-0F 00-11-00 11 TYPE ADDRESSx Vx F7
+│  │                 │  │    │        │
+│  │                 │  │    │        └── Parameter value (00-7F)
+│  │                 │  │    └─────────── Channel address (00-07)
+│  │                 │  └───────────────── Graphic type (00-07)
+│  │                 └──────────────────── Command: 0x11 (Graphics)
+│  └────────────────────────────────────── Elektron ID (00-01-0F)
+└──────────────────────────────────────── SysEx start
 
 F7 = SysEx end
 ```
