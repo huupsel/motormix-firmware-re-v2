@@ -1,8 +1,16 @@
 # Motor Mix Firmware Reverse Engineering - Phase 2
 
-**Goal:** Understand and document how the Motor Mix MIDI controller firmware generates Control Change (CC) messages for the 8 faders.
+**Primary Goal:** Fully understand the complete Motor Mix firmware architecture to enable custom modifications and firmware development.
 
-**Status:** 🔍 Active Analysis - Core findings documented, deeper disassembly in progress
+**Scope:** 
+- Complete firmware architecture mapping
+- All hardware interfaces (ADC, UART, ports, timers)
+- Fader input processing and ADC conversion
+- MIDI message generation and transmission
+- Memory layout and data structures
+- Identification of all modification points
+
+**Status:** 🔍 Active Analysis - Hardware identified, core CC patterns found, Phase 2 disassembly starting
 
 ---
 

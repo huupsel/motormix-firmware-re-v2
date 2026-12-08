@@ -1,0 +1,156 @@
+======================================================================
+MOTOR MIX FIRMWARE ANALYSIS - PHASE 2
+======================================================================
+✓ Loaded firmware: 65536 bytes
+
+Found 629 unique function targets
+
+======================================================================
+TOP CALLED FUNCTIONS
+======================================================================
+ 1. 0x3C4D: 150 calls ← Utility (possibly timing)
+ 2. 0x2D20: 110 calls ← UART/MIDI transmission
+ 3. 0x2D09:  88 calls ← UART/MIDI transmission
+ 4. 0x877C:  75 calls ← MIDI dispatcher (key!)
+ 5. 0x39FF:  69 calls
+ 6. 0x3BB6:  66 calls
+ 7. 0x396E:  63 calls
+ 8. 0x3D94:  57 calls
+ 9. 0x81C1:  56 calls
+10. 0x391F:  47 calls
+11. 0xBADC:  43 calls
+12. 0x3CCD:  42 calls
+13. 0x9D09:  35 calls
+14. 0x3C5E:  32 calls
+15. 0x3A41:  27 calls
+
+======================================================================
+MIDI MESSAGE PATTERNS
+======================================================================
+0x80: Note Off             ( 107 occurrences)
+0x90: Note On              ( 389 occurrences)
+0xB0: Control Change       ( 112 occurrences)
+0xC0: Program Change       ( 288 occurrences)
+0xF0: SysEx Start          ( 804 occurrences)
+0xF7: SysEx End            (  37 occurrences)
+0xFE: Active Sensing       (  34 occurrences)
+
+======================================================================
+MIDI CC TRANSMISSION SEQUENCES
+======================================================================
+Found 82 MOV A, #0xB0 sequences
+
+First 10 occurrences:
+
+1. At 0x002B6:
+   0x002B6: MOV A, #0xB0
+   0x002B8: MOV 0x58, #0x0F
+   0x002BB: ??? 0x8A
+   0x002BC: ??? 0x59
+   0x002BD: MOV 0x5A, #0x2F
+   0x002C0: MOV 0x5B, #0x40
+   0x002C3: LCALL 0x877C
+   0x002C6: MOV A, 0x5C
+
+2. At 0x002E0:
+   0x002E0: MOV A, #0xB0
+   0x002E2: MOV 0x58, #0x0F
+   0x002E5: ??? 0x8A
+   0x002E6: ??? 0x59
+   0x002E7: MOV 0x5A, #0x2F
+   0x002EA: MOV 0x5B, #0x40
+   0x002ED: LCALL 0x877C
+   0x002F0: MOV A, 0x5C
+
+3. At 0x00355:
+   0x00355: MOV A, #0xB0
+   0x00357: LCALL 0x877C
+   0x0035A: RET
+
+4. At 0x00707:
+   0x00707: MOV A, #0xB0
+   0x00709: ??? 0x45
+   0x0070A: ??? 0x4C
+   0x0070B: MOV 0x58, A
+   0x0070D: MOV 0x59, #0x48
+   0x00710: MOV 0x5A, #0x41
+   0x00713: LCALL 0x86BF
+   0x00716: LCALL 0x09A9
+
+5. At 0x0085E:
+   0x0085E: MOV A, #0xB0
+   0x00860: ??? 0x45
+   0x00861: ??? 0x4C
+   0x00862: MOV 0x58, A
+   0x00864: MOV 0x59, #0x4C
+   0x00867: MOV 0x5A, #0x4F
+   0x0086A: LCALL 0x86BF
+   0x0086D: ??? 0x20
+
+6. At 0x00882:
+   0x00882: MOV A, #0xB0
+   0x00884: ??? 0x45
+   0x00885: ??? 0x4C
+   0x00886: MOV 0x58, A
+   0x00888: MOV 0x59, #0x48
+   0x0088B: MOV 0x5A, #0x01
+   0x0088E: LCALL 0x86BF
+   0x00891: LCALL 0x09A9
+
+7. At 0x00931:
+   0x00931: MOV A, #0xB0
+   0x00933: ??? 0x45
+   0x00934: ??? 0x4C
+   0x00935: MOV 0x58, A
+   0x00937: MOV 0x59, #0x4C
+   0x0093A: MOV 0x5A, #0x0F
+   0x0093D: LCALL 0x86BF
+   0x00940: ??? 0x20
+
+8. At 0x00948:
+   0x00948: MOV A, #0xB0
+   0x0094A: MOV 0x58, #0x0F
+   0x0094D: MOV 0x59, #0x0B
+   0x00950: MOV 0x5A, #0x2F
+   0x00953: ??? 0x85
+   0x00954: MOVX @DPTR, A (UART TX)
+   0x00955: ??? 0x5B
+   0x00956: ??? 0x85
+
+9. At 0x00969:
+   0x00969: MOV A, #0xB0
+   0x0096B: MOV 0x58, #0x0F
+   0x0096E: MOV 0x59, #0x0B
+   0x00971: MOV 0x5A, #0x2F
+   0x00974: ??? 0x85
+   0x00975: MOVX @DPTR, A (UART TX)
+   0x00976: ??? 0x5B
+   0x00977: ??? 0x53
+
+10. At 0x00B59:
+   0x00B59: MOV A, #0xB0
+   0x00B5B: ??? 0x45
+   0x00B5C: ??? 0x4C
+   0x00B5D: MOV 0x58, A
+   0x00B5F: LCALL 0x86BF
+   0x00B62: LCALL 0x1DAF
+   0x00B65: LCALL 0x0BD3
+   0x00B68: RET
+
+======================================================================
+INSTRUCTION FREQUENCY
+======================================================================
+0x00 (NOP  ): 15437 - No operation
+0x12 (LCALL):  2513 - Long call
+0x20 (JB   ):  7921 - Jump if bit
+0x22 (RET  ):  1667 - Return
+0x75 (MOV  ):  2232 - Move immediate to direct
+0xC0 (PUSH ):   288 - Push to stack
+0xD0 (POP  ):   473 - Pop from stack
+0xD5 (DJNZ ):    99 - Decrement & jump if not zero
+0xE0 (MOVX ):   174 - Move from external RAM
+0xF0 (MOVX ):   804 - Move to external RAM
+
+======================================================================
+Analysis complete!
+======================================================================
