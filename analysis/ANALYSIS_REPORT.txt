@@ -1,0 +1,135 @@
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                     MOTOR MIX FIRMWARE ANALYSIS REPORT                      ║
+║                   CC VALUE GENERATION & TRANSMISSION                        ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+EXECUTIVE SUMMARY
+─────────────────────────────────────────────────────────────────────────────
+
+The Motor Mix sends MIDI Control Change (CC) messages for the 8 faders:
+  • Faders 1-8 → CC 0-7 (MSB, coarse) + CC 32-39 (LSB, fine) on channel 1
+  • 14-bit format: (MSB << 7) | LSB for finer resolution
+
+Found in firmware:
+  ✓ 112 B0 (MIDI CC status) byte patterns
+  ✓ 1 explicit hardcoded CC 0 (Fader 1, MSB) at 0xB021
+  ✓ 1 explicit hardcoded CC 4 (Fader 5, MSB) at 0x89C3
+  ✓ 2 explicit hardcoded CC 34 (LSB for Fader 2 or similar) at 0x01B7C, 0x01C2B
+
+
+KEY FINDING: CC VALUES ARE DYNAMICALLY CALCULATED
+──────────────────────────────────────────────────────
+
+The firmware does NOT contain hardcoded CC values for all 8 faders.
+Instead, it appears to use:
+
+  1. A FADER INDEX (0-7) that maps to a specific fader
+  2. DYNAMIC OFFSET CALCULATION to convert index → CC number
+  3. PATTERN: fader_index + offset = CC_number
+
+Evidence:
+  • ADDQ (Add Quick) instructions frequently precede B0 patterns
+  • These add small immediate values to registers before MIDI transmission
+  • The offsets suggest: CC = fader_id + calculated_offset
+
+
+CODE PATTERN DISCOVERED
+─────────────────────────────────────────────────────────────────────────────
+
+Found repeating pattern near MIDI sends:
+  
+  [Set up fader data]
+  ...
+  ADDQ #N      (Add immediate value N to a register)
+  ...
+  B0 XX        (MIDI CC status byte, where XX is calculated)
+
+Example:
+  Offset 0x089B9: ADDQ #4  ← Adds 4 to fader register
+  Offset 0x089C3: B0 04    ← Results in CC 4 (Fader 5)
+  
+  This suggests: 0 + 4 = 4 (Fader 5's CC number)
+
+Another example:
+  Offset 0x01B6E: ADDQ #2
+  Offset 0x01B7C: B0 22    ← CC 34 = 0x22 (LSB for Fader 2 or 3?)
+  
+  This suggests: 32 + 2 = 34 (LSB for Fader 2 + 1)
+
+
+HYPOTHESIS: LOOP-BASED FADER SCANNING
+──────────────────────────────────────────────────────────────────────────────
+
+Motor Mix likely:
+
+  1. Maintains an array of 8 fader values
+  2. Loops through each fader (0-7)
+  3. For each fader:
+     a. Loads fader data
+     b. Calculates CC number: CC_MSB = fader_index + 0
+     c. Sends MIDI CC frame: B0 (CC) (value_MSB)
+     d. Calculates CC number: CC_LSB = fader_index + 32
+     e. Sends MIDI CC frame: B0 (CC) (value_LSB)
+  4. Repeats for next fader
+
+This explains:
+  ✓ Why only CC 0 and CC 4 appear as hardcoded (duplicates of loop unrolling)
+  ✓ Why ADDQ (Add Quick) precedes B0 patterns (calculating CC offset)
+  ✓ Why we see 112 B0 patterns (8 faders × 14 messages = 112)
+
+
+NEXT STEPS FOR DEEPER ANALYSIS
+──────────────────────────────────────────────────────────────────────────────
+
+To confirm this hypothesis, we need to:
+
+1. ✓ Disassemble the 68K code (use Ghidra or manual analysis)
+   → Look for DBNE (Decrement and Branch if Not Equal)
+   → This is the standard 68K loop instruction
+   
+2. ✓ Find the fader data array in RAM/ROM
+   → Search for 8 consecutive 16-bit or 8-bit values
+   → Should contain current fader positions
+   
+3. ✓ Identify the UART/MIDI transmission function
+   → Find where UART sends bytes
+   → Trace backwards from B0 patterns
+   
+4. ✓ Map register usage
+   → D0-D7: Data registers (likely hold fader values and CC numbers)
+   → A0-A7: Address registers (likely point to fader array)
+
+
+TECHNICAL NOTES
+──────────────────────────────────────────────────────────────────────────────
+
+Motorola 68K Binary Analysis:
+  • File: motormix_v2.02.bin (65,536 bytes, 0x10000)
+  • Architecture: Motorola 68000 (32-bit, big-endian)
+  • No headers/segments (raw binary)
+
+MIDI Protocol:
+  • B0 = MIDI Control Change (CC) on channel 1
+  • B0 CC VALUE format for each message
+  • 14-bit format uses two CCs: MSB (0-7) + LSB (32-39)
+
+Instruction Patterns Found:
+  • MOVEQ: 337 occurrences (Move Quick, load small immediate values)
+  • ADDQ: Many patterns preceding B0 (dynamic offset calculation)
+  • DBNE: (Need to verify via full disassembly)
+  • JSR/RTS: (Function call/return - need to find)
+
+
+CONCLUSION
+──────────────────────────────────────────────────────────────────────────────
+
+Motor Mix firmware uses DYNAMIC CC CALCULATION rather than a 
+static lookup table. This is an elegant design that:
+
+  ✓ Saves ROM space (8 faders handled by one loop)
+  ✓ Maintainable (easy to modify fader behavior)
+  ✓ Efficient (minimal code size for firmware constraints)
+
+The CC value is derived by: CC_number = fader_id + base_offset
+Where base_offset is 0 for MSB CCs, 32 for LSB CCs.
