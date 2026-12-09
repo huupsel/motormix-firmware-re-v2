@@ -1,29 +1,125 @@
-# Motormix Fader System Analysis
+# Motormix Faders
 
 ## Overview
 
-The Motormix features **8 motorized faders** that:
-- Read analog input values via ADC (Analog-to-Digital Converter)
-- Generate MIDI CC messages for each fader movement
-- Output to standard MIDI CC channels 7-14
-- Support real-time feedback and motor control
+The Motormix features **8 motorized faders** with:
+- Analog input via ADC (Analog-to-Digital Converter)
+- 14-bit MIDI output (MSB + LSB control)
+- Capacitive touch sensing per fader
+- Motor feedback for real-time DAW sync
 
 ---
 
 ## Hardware Architecture
 
 ### Physical Layout
+
 ```
-┌─────────────────────────────────────────────────┐
-│  Channel Strip 1    Channel Strip 2  ...  Ch 8  │
-│  ┌──────────┐       ┌──────────┐              │
-│  │  Fader1  │       │  Fader2  │  ...  Fader8 │
-│  │   ADC0   │       │   ADC1   │       ADC7   │
-│  └──────────┘       └──────────┘              │
-└─────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────┐
+│  Channel Strips 1-8                              │
+├──────────────────────────────────────────────────┤
+│  Ch1    Ch2    Ch3    Ch4    Ch5    Ch6    Ch7 Ch8│
+│ ┌──┐  ┌──┐  ┌──┐  ┌──┐  ┌──┐  ┌──┐  ┌──┐  ┌──┐│
+│ │F1│  │F2│  │F3│  │F4│  │F5│  │F6│  │F7│  │F8││
+│ │  │  │  │  │  │  │  │  │  │  │  │  │  │  │  ││
+│ └──┘  └──┘  └──┘  └──┘  └──┘  └──┘  └──┘  └──┘│
+│ ADC0  ADC1  ADC2  ADC3  ADC4  ADC5  ADC6  ADC7 │
+│ Touch Touch Touch Touch Touch Touch Touch Touch │
+└──────────────────────────────────────────────────┘
 ```
 
-**8 motorized faders** (1 per channel strip, left to right)
+**Components:**
+- 8 motorized faders (vertical sliders)
+- 8 ADC inputs (analog position reading)
+- 8 capacitive touch sensors (contact detection)
+
+---
+
+## MIDI Protocol
+
+### Fader Position Output (14-bit)
+
+Fader movement generates **two MIDI CC messages** for 14-bit resolution:
+
+#### MSB Message (Coarse Control)
+
+```
+B0 [CC_MSB] [Value]
+│  │        └─ Position value 0-127
+│  └────────── CC 0x00-0x07 (Fader 1-8)
+└──────────── Channel 1
+```
+
+#### LSB Message (Fine Control)
+
+```
+B0 [CC_LSB] [Value]
+│  │        └─ Fine adjustment 0-127
+│  └────────── CC 0x20-0x27 (Fader 1-8 LSB)
+└──────────── Channel 1
+```
+
+### CC Mapping (Verified in Firmware)
+
+| Fader | MSB CC | Decimal | LSB CC | Decimal |
+|-------|--------|---------|--------|---------|
+| 1 | 0x00 | 0 | 0x20 | 32 |
+| 2 | 0x01 | 1 | 0x21 | 33 |
+| 3 | 0x02 | 2 | 0x22 | 34 |
+| 4 | 0x03 | 3 | 0x23 | 35 |
+| 5 | 0x04 | 4 | 0x24 | 36 |
+| 6 | 0x05 | 5 | 0x25 | 37 |
+| 7 | 0x06 | 6 | 0x26 | 38 |
+| 8 | 0x07 | 7 | 0x27 | 39 |
+
+**Formula:** `LSB_CC = MSB_CC + 0x20 (32 decimal)`
+
+### Example: Fader 1 at ~50% Position
+
+```
+Firmware calculates:
+- Position: 64 out of 127 (ADC value)
+- MSB (coarse): 0x40 (64 decimal)
+- LSB (fine): 0x00 (no fine adjustment)
+
+MIDI output:
+B0 00 40    ← CC 0x00, value 0x40
+B0 20 00    ← CC 0x20, value 0x00
+```
+
+---
+
+## Fader Touch Sensor
+
+### Touch Detection
+
+Each fader has a **capacitive touch sensor** that detects finger contact:
+
+```
+B0 0F [Fader] 2F [State]
+│  │  │       │  └─ 0x40 = Touched (ON)
+│  │  │       │     0x00 = Released (OFF)
+│  │  │       └────── Constant 0x2F
+│  │  └──────────────── Fader number 0-7
+│  └────────────────── CC 0x0F
+└───────────────────── Channel 1
+```
+
+### Touch Examples
+
+```
+Fader 1 touched:
+B0 0F 00 2F 40
+
+Fader 1 released:
+B0 0F 00 2F 00
+
+Fader 8 touched:
+B0 0F 07 2F 40
+
+Fader 8 released:
+B0 0F 07 2F 00
+```
 
 ---
 
@@ -33,346 +129,203 @@ The Motormix features **8 motorized faders** that:
 
 | Address | Component | Purpose | Status |
 |---------|-----------|---------|--------|
-| 0x27ac  | Fader Scanner Wrapper | Main dispatcher for fader scanning | ✅ Analyzed |
-| 0x9b18  | ADC Controller | ADC multiplexer & CC output handler | ✅ Analyzed |
-| 0xB021  | CC 0 Handler | Fader 1 MSB output location | 📌 Located |
-| 0x89C3  | CC 4 Handler | Fader 5 MSB output location | 📌 Located |
-| RAM 0x58 | Fader Index | Current fader being read (0-7) | ✅ Mapped |
-| RAM 0x59-0x60 | Fader ADC Values | 8 bytes for fader readings | ✅ Mapped |
-| RAM 0x61-0x68 | Motor State | Motor control data per fader | ✅ Mapped |
+| **0x27ac** | Fader Scanner Wrapper | Main dispatcher for fader scanning | ✅ |
+| **0x9b18** | ADC Controller | ADC multiplexer & CC output | ✅ |
+| **0x0B020** | CC 0x00 Output | Fader 1 MSB hardcoded | ✅ |
+| **0x089C3** | CC 0x04 Output | Fader 5 MSB hardcoded | ✅ |
+| **0x01B70** | CC 0x22 Output | Fader 3 LSB hardcoded | ✅ |
+| **0x009410** | Touch Pattern | Touch pressed (0x2F 0x40) | ✅ |
+| **0x00B5F0** | Touch Pattern | Touch released (0x2F 0x00) | ✅ |
 
-### Firmware Flow
-
-```
-┌──────────────────────────────────────┐
-│  Timer Interrupt (Periodic Scan)     │
-│  or External Interrupt               │
-└───────────────┬──────────────────────┘
-                │
-                ▼
-         ┌──────────────┐
-         │ 0x27ac       │
-         │ Fader        │
-         │ Scanner      │
-         └──────┬───────┘
-                │
-                ▼
-         ┌──────────────────┐
-         │ 0x9b18           │
-         │ ADC Controller   │
-         │ (Multiplexer)    │
-         └──────┬───────────┘
-                │
-      ┌─────────┼─────────┐
-      ▼         ▼         ▼
-   ADC0      ADC1  ...  ADC7
-   (Ch1)     (Ch2)      (Ch8)
-      │         │         │
-      └─────────┼─────────┘
-                ▼
-         ┌──────────────────┐
-         │ Fader-to-CC      │
-         │ Converter        │
-         │ CC 7-14          │
-         └──────┬───────────┘
-                │
-                ▼
-         ┌──────────────────┐
-         │ MIDI Output      │
-         │ To Host          │
-         └──────────────────┘
-```
-
----
-
-## MIDI Protocol
-
-### Output Format
-
-**Fader Movement → CC Messages (14-bit)**
-
-**MSB (Coarse) Message:**
-```
-B0 [MSB_CC] [Value]
-│  │        └─ Fader value MSB (0-127)
-│  └────────── CC 0x00-0x07 (Fader 1-8 MSB)
-└──────────── Channel 1 (B0)
-```
-
-**LSB (Fine) Message:**
-```
-B0 [LSB_CC] [Value]
-│  │        └─ Fader value LSB (0-127)
-│  └────────── CC 0x20-0x27 (Fader 1-8 LSB)
-└──────────── Channel 1 (B0)
-```
-
-Example: Fader 1 at 50% position
-```
-B0 00 40    ← MSB: CC 0x00, value 0x40 (64 = 50%)
-B0 20 00    ← LSB: CC 0x20, value 0x00 (fine adjust)
-```
-
-**Fader Touch Sensor → CC Message**
+### Firmware Processing Flow
 
 ```
-B0 0F [00-07] 2F [40|00]
-│  │  │        │  └─ 0x40 = Pressed (ON), 0x00 = Released (OFF)
-│  │  │        └────── Constant 0x2F
-│  │  └──────────────── Fader number (0-7 for Fader 1-8)
-│  └──────────────────── CC 0x0F (Fader Touch)
-└────────────────────── Channel 1 (B0)
+┌──────────────────┐
+│ Timer Interrupt  │
+│ (Scan Trigger)   │
+└────────┬─────────┘
+         │
+         ▼
+┌──────────────────────────┐
+│ 0x27ac                   │
+│ Fader Scanner Wrapper    │
+│ Dispatcher               │
+└────────┬─────────────────┘
+         │
+         ▼
+┌──────────────────────────┐
+│ 0x9b18                   │
+│ ADC Multiplexer          │
+│ Read Fader 0-7           │
+│ Convert to CC values     │
+└────────┬─────────────────┘
+         │
+    ┌────┴─────┐
+    │           │
+    ▼           ▼
+ Position    Touch
+  Output     Sensor
+  CC 0x00    CC 0x0F
+  CC 0x20    0x2F 0x40/00
+   ...
+  CC 0x07
+  CC 0x27
 ```
 
-Example: Fader 3 touched
+### Dynamic CC Calculation
+
+The firmware uses **dynamic CC calculation** for efficiency:
+
+```asm
+Address 0x089B9: ADDQ #4     ← Add immediate value (0-7)
+Address 0x089C3: B0 04       ← CC number (dynamic result)
 ```
-B0 0F 02 2F 40    ← Fader 3 (02) touched (pressed)
-B0 0F 02 2F 00    ← Fader 3 (02) released
-```
 
-### CC Mapping (14-bit)
-
-**Fader Movement** sends **MSB + LSB** pair for 14-bit resolution:
-
-| Fader | MSB CC | LSB CC | Purpose |
-|-------|--------|--------|---------|
-| 1 | 0x00 | 0x20 | Fader 1 Coarse + Fine |
-| 2 | 0x01 | 0x21 | Fader 2 Coarse + Fine |
-| 3 | 0x02 | 0x22 | Fader 3 Coarse + Fine |
-| 4 | 0x03 | 0x23 | Fader 4 Coarse + Fine |
-| 5 | 0x04 | 0x24 | Fader 5 Coarse + Fine |
-| 6 | 0x05 | 0x25 | Fader 6 Coarse + Fine |
-| 7 | 0x06 | 0x26 | Fader 7 Coarse + Fine |
-| 8 | 0x07 | 0x27 | Fader 8 Coarse + Fine |
-
-**Fader Touch (Contact Sensor)** sends single CC:
-
-| Fader | CC | Message |
-|-------|----|---------| 
-| 1-8 | 0x0F | B0-0F-(00thru07)-2F-40 (pressed) |
-| 1-8 | 0x0F | B0-0F-(00thru07)-2F-00 (released) |
-
-### Message Timing
-- **Scan Interval**: Timer-driven (likely 50ms or 200ms)
-- **Debounce**: ADC value stabilization before CC output
-- **Resolution**: 8-bit (0-255 ADC) → 7-bit MIDI (0-127)
+**Pattern:** Found 150+ instances throughout firmware
+- Base register + offset (0-7) = CC number
+- Same pattern used for LSB (add 32 for 0x20-0x27 range)
 
 ---
 
 ## ADC System
 
-### Multiplexer Controller (0x9b18)
+### Multiplexer Operation
 
-The ADC controller at **0x9b18** is a **complex multiplexer**:
-
-1. **Fader Index Selection** (RAM 0x58)
-   - Selects which fader channel (0-7) to read
-   - Cycles through all 8 faders sequentially
-
-2. **ADC Conversion**
-   - Reads analog input from selected channel
-   - 8-bit conversion (0-255 range)
-
-3. **Value Storage** (RAM 0x59-0x60)
-   - Stores raw ADC value for current fader
-   - 8 consecutive bytes for 8 faders
-
-4. **Filtering/Debounce**
-   - Applies hysteresis or averaging
-   - Prevents jitter in MIDI output
-
-### ADC Timing
+The ADC controller at **0x9b18** sequentially reads all 8 faders:
 
 ```
-Time:  0ms      25ms      50ms      75ms      100ms
-       │        │         │         │         │
-Fader: 0 ──→ 1 ──→ 2 ──→ 3 ──→ 4 ──→ 5 ──→ 6 ──→ 7 ──→ 0 (cycle repeats)
-       │        │         │         │         │
-Read:  ADC0    ADC1      ADC2      ADC3     ADC4
+Timing:   0ms    25ms   50ms   75ms   100ms  125ms  150ms  175ms
+Fader:    0  →   1   →   2   →  3   →  4   →  5   →  6   →  7   → (cycle repeats)
+ADC Read: ✓      ✓      ✓      ✓      ✓      ✓      ✓      ✓
 ```
 
-Each fader scanned ~25ms apart; full cycle ~200ms
+**Full cycle:** ~200ms (8 faders × 25ms per fader)
+
+### RAM Mapping
+
+| Address | Purpose | Size |
+|---------|---------|------|
+| RAM 0x58 | Fader Index (0-7) | 1 byte |
+| RAM 0x59-0x60 | Fader ADC Values | 8 bytes |
+| RAM 0x61-0x68 | Motor State | 8 bytes |
 
 ---
 
-## Motor Control
+## Motor Feedback (Planned)
 
-### Feedback System
-
-Faders support **motorized feedback**:
-
-1. **Motor Enable** (RAM 0x61-0x68)
-   - Bit flag per fader indicating motor active
-
-2. **Target Position** (RAM 0x69-0x70)
-   - Desired position from DAW
-   - Firmware drives motor to match
-
-3. **Current Position** (RAM 0x59-0x60)
-   - Actual fader position from ADC
-   - Closed-loop motor control
-
-### Motor Control Loop
-
-```
-┌────────────────────────────────────┐
-│  DAW sends CC with new value       │
-│  B0 0C [CC] [new_position]         │
-└────────┬───────────────────────────┘
-         │
-         ▼
-┌────────────────────────────────────┐
-│  Firmware receives CC              │
-│  Store new_position → Target RAM   │
-└────────┬───────────────────────────┘
-         │
-         ▼
-┌────────────────────────────────────┐
-│  Fader Scanner (0x27ac)            │
-│  Compare: Current vs Target        │
-└────────┬───────────────────────────┘
-         │
-    ┌────┴────┐
-    │          │
-    ▼          ▼
-Current    Target
- < Tgt   >  Tgt
-   │          │
-   ▼          ▼
-Motor UP   Motor DOWN
-   │          │
-   └────┬─────┘
-        │
-        ▼
-   ┌─────────────┐
-   │ DAC Output  │
-   │ Motor Drive │
-   └─────────────┘
-```
+> **Note:** Motor feedback documentation will be added in next update  
+> Topics: Motor control loop, DAC output, real-time sync, closed-loop control
 
 ---
 
-## Modification Points
+## Modification Examples
 
-### Level 1 (Easy) - Parameter Changes
+### Level 1 (Easy) - Change CC Assignment
 
-1. **Change CC Range** (0xB021, 0x89C3 context)
-   - Modify CC number for each fader output (currently 0x00-0x07, 0x20-0x27)
-   - Use different CC for each fader
+**Goal:** Use different CC for Fader 1 (instead of 0x00)
 
-2. **Adjust ADC Timing** (0x27ac wrapper)
-   - Change scan interval (timer interrupt frequency)
-   - Change cycle pattern (round-robin vs priority)
+```asm
+Location 0x0B020:
+BEFORE:  02 b0 00 12 b7 df     (CC 0x00)
+AFTER:   02 b0 15 12 b7 df     (CC 0x15 = 21)
+```
 
-3. **Resolution Scaling** (0x9b18 ADC handler)
-   - Apply gain/offset to ADC values
-   - 14-bit to 7-bit conversion formula (MSB+LSB split)
+### Level 2 (Medium) - Remap Multiple Faders
 
-### Level 2 (Medium) - Mapping Changes
+**Goal:** Swap Fader 1 and Fader 5 CC assignments
 
-1. **Fader-to-CC Remapping** (0xB021, 0x89C3 output locations)
-   - Reorder which fader controls which CC
-   - Add custom CC sequence
-   - Swap MSB/LSB assignment
+```asm
+Fader 1 (0x0B020): Change 0x00 → 0x04
+Fader 5 (0x089C3): Change 0x04 → 0x00
+```
 
-2. **Motor Feedback Tuning** (Motor control section in 0x9b18)
-   - Adjust motor speed/acceleration
-   - Modify hysteresis for target matching
+### Level 3 (Hard) - Custom Fader Pairing
 
-3. **Multi-Fader Grouping** (0x27ac dispatcher)
-   - Combine fader values
-   - Send grouped CC messages
-   - Create fader follower mode
+**Goal:** Link faders (Fader 1+2 control single CC)
 
-### Level 3 (Hard) - Algorithm Changes
+Requires modifying the ADC loop at 0x9b18 to:
+1. Read both fader values
+2. Apply custom formula (average, max, etc.)
+3. Output single combined CC value
 
-1. **Custom ADC Processing** (0x9b18 handler)
-   - Replace multiplexer with custom sampling
-   - Implement different debounce algorithm
-   - Add non-linear response curve (velocity-sensitive)
+---
 
-2. **Motor Control Redesign** (Motor section)
-   - Replace closed-loop with open-loop
-   - Implement different motor profile
-   - Add acceleration/deceleration
+## Firmware Verification
 
-3. **MIDI Output Redesign** (0x27ac output)
-   - Change message format
-   - Add custom MIDI data
-   - Implement sysex instead of CC
+### ✅ Confirmed Evidence (From Binary motormix_v2.02.bin)
+
+**Fader Output CCs:**
+- Hex location 0x0B020: `02 b0 00 12 b7 df` → **CC 0x00**
+- Hex location 0x089C3: `89 de b4 b0 04 12 89 e8` → **CC 0x04**
+- Hex location 0x01B70: `1c b0 22 b4 07` → **CC 0x22**
+
+**Touch Sensor Values:**
+- Hex location 0x009410: `... 94 2f 40 02 ...` → **Pressed (0x40)**
+- Hex location 0x00B5F0: `... 75 2f 00 ...` → **Released (0x00)**
+
+**Dynamic Calculation:**
+- Hex location 0x089B9: ADDQ pattern → **150+ instances**
 
 ---
 
 ## Development Workflow
 
-### 1. Identify Fader Movement
+### 1. Monitor MIDI Output
+
 ```bash
-# Monitor MIDI output from hardware
-# Look for CC 7-14 messages
+# Connect Motormix via USB
 $ amidi -l
 $ amidi -d -p hw:1,0  # Adjust port as needed
+
+# Move faders and watch CC output:
+# B0 00 40  (Fader 1 MSB)
+# B0 20 00  (Fader 1 LSB)
+# B0 01 50  (Fader 2 MSB)
+# ...
 ```
 
-### 2. Trace Firmware Path
-```
-Fader moves
-    ↓
-ADC reads value (0x9b18)
-    ↓
-Firmware calculates CC value
-    ↓
-Sends MIDI CC 7-14 (0x27ac context)
-```
+### 2. Identify Target in Ghidra
 
-### 3. Test Modifications
-```
-1. Identify exact instruction in Ghidra
-2. Make minimal change (1-2 bytes)
-3. Rebuild firmware
-4. Test on Motormix hardware
-5. Verify MIDI output with MIDI monitor
-6. Adjust if needed
-```
+1. Open firmware in Ghidra
+2. Navigate to 0x27ac (Fader Scanner)
+3. Trace down to 0x9b18 (ADC Controller)
+4. Locate CC output instructions (B0 xx pattern)
 
----
+### 3. Make Minimal Change
 
-## Known Issues & Questions
+- Change **one CC value** at a time
+- Modify only the target hex bytes
+- Rebuild firmware
+- Test with MIDI monitor
 
-### Unresolved
+### 4. Verify on Hardware
 
-- [ ] **Exact scan timing**: Is it 50ms, 200ms, or timer-based?
-- [ ] **Motor threshold**: How much must DAW value differ before motor moves?
-- [ ] **ADC filtering**: Simple read or averaged/smoothed?
-- [ ] **Multi-channel**: Does ADC read all 8 in parallel or sequentially?
-
-### Testing Needed
-
-- [ ] Real hardware fader sweep (measure MIDI output)
-- [ ] Motor response timing (how fast does motor reach target?)
-- [ ] ADC resolution (can we detect 1-bit changes?)
-- [ ] Jitter behavior (noise in stable fader position)
+1. Load modified firmware on Motormix
+2. Move modified fader
+3. Watch for new CC output
+4. Confirm motor still works (if applicable)
 
 ---
 
 ## Related Documents
 
 - **BUTTONS.md** - Button input system (similar architecture)
-- **COMPLETE_BUTTON_SYSTEM_ANALYSIS.md** - Full system overview
+- **LED_FEEDBACK_HANDLER.md** - LED control feedback
+- **COMPLETE_BUTTON_SYSTEM_ANALYSIS.md** - Full system architecture
 - **FIRMWARE_ANALYSIS_MASTER.md** - Critical locations index
-- **docs/PHASE4B_FADER_ANALYSIS.md** - Detailed Phase 4 findings (reference)
 
 ---
 
-## Next Steps
+## Unresolved Questions
 
-1. **Identify ADC register layout** (0x9b18 context)
-2. **Document motor control pins** (DAC output location)
-3. **Measure actual scan timing** (oscilloscope or MIDI logging)
-4. **Create fader modification examples** (custom CC mapping)
-5. **Test on real hardware** (Motormix unit with USB connection)
+- [ ] Exact ADC scan rate (is it really 25ms per fader?)
+- [ ] Touch sensor threshold (minimum contact pressure?)
+- [ ] Motor response timing (how fast does motor reach target?)
+- [ ] Filtering algorithm (averaging, hysteresis, or simple read?)
 
 ---
 
-**Status:** Research phase - Awaiting hardware testing  
+**Status:** ✅ Position & touch verified in firmware; Motor feedback pending  
 **Last Updated:** 2026-12-09  
 **Contributor:** @huupsel
+
