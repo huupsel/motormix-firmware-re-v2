@@ -80,10 +80,25 @@
 
 ## LED Feedback Patterns
 
+**Firmware Locations:**
+- **0x7626** - LED/Button control routine
+- **0xbadc** - All LEDs ON (button lighting)
+- **0x3bb6** - LED sequence/rainbow pattern
+- **0xb7c9** - LED/Button shutdown
+
 **TO BE DETERMINED:** Welke CC/Button ID/Values voor LED aan/uit?
 
 Mogelijke patronen:
 - Dezelfde CC 0x0F met andere data values?
 - Andere CC channel?
 - Andere SysEx commands?
+
+---
+
+## Button Input Handlers
+
+**Firmware Locations:**
+- **0x04CF** - External interrupt handler (button detection)
+- **0x055D** - Button combo validation function
+- **0x877C** - CC dispatcher (sends button CC messages via UART)
 
