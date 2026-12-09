@@ -12,40 +12,44 @@ Complete Ableton integration for the CM Labs Motormix hardware emulator.
 
 ## Installation
 
-### Step 1: Locate Remote Scripts Folder
+### Step 1: Locate User Library
 
 **macOS:**
 ```bash
-~/Music/Ableton Live 11 Preferences/Remote Scripts/
+~/Music/Ableton/User Library/Remote Scripts/
 ```
 
 **Windows:**
 ```
-C:\Users\<YourUsername>\AppData\Roaming\Ableton\Live 11.x\Preferences\Remote Scripts\
+C:\Users\<YourUsername>\Documents\Ableton\User Library\Remote Scripts\
 ```
 
-**Linux:**
+### Step 2: Create Remote Scripts Folder (if it doesn't exist)
+
 ```bash
-~/.ableton/Live 11.x_x/Preferences/Remote Scripts/
+mkdir -p ~/Music/Ableton/User\ Library/Remote\ Scripts
 ```
 
-### Step 2: Create Motormix Folder
+### Step 3: Create Motormix Folder
 
-Create a new folder inside Remote Scripts:
 ```bash
-mkdir "Remote Scripts/Motormix"
+mkdir "~/Music/Ableton/User Library/Remote Scripts/Motormix"
 ```
 
-### Step 3: Copy Remote Script
+### Step 4: Copy Remote Script
 
 Copy `ableton_motormix_remote.py` to:
 ```
-Motormix/__init__.py
+~/Music/Ableton/User Library/Remote Scripts/Motormix/__init__.py
 ```
 
-Rename it to `__init__.py` exactly.
+**On macOS terminal:**
+```bash
+cp emulator/ableton_motormix_remote.py \
+   ~/Music/Ableton/User\ Library/Remote\ Scripts/Motormix/__init__.py
+```
 
-### Step 4: Restart Ableton Live
+### Step 5: Restart Ableton Live
 
 Fully close and restart Ableton Live.
 
@@ -137,8 +141,9 @@ MIDI Value  → Ableton Volume
 
 1. Check file is named `__init__.py` exactly
 2. Folder is `Motormix` with capital M
-3. Restart Ableton completely
-4. Check log for syntax errors:
+3. Location is correct: `~/Music/Ableton/User Library/Remote Scripts/Motormix/`
+4. Restart Ableton completely
+5. Check log for syntax errors:
    ```bash
    cat ~/Library/Logs/Ableton\ Live\ [version].log
    ```
