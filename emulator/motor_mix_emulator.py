@@ -203,7 +203,7 @@ class MotorMixEmulator(QMainWindow):
     
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("Motor Mix Emulator - MIDI Controller")
+        self.setWindowTitle("Motormix")
         self.setGeometry(100, 50, 1400, 700)
         self.setStyleSheet("QMainWindow { background-color: #1a1a1a; color: #fff; }")
         
@@ -237,38 +237,17 @@ class MotorMixEmulator(QMainWindow):
         # === HEADER SECTION ===
         header_layout = QHBoxLayout()
         
-        title = QLabel("🎚️ Motor Mix Hardware Emulator")
+        title = QLabel("🎚️ Motormix")
         title.setFont(QFont("Arial", 14, QFont.Weight.Bold))
         header_layout.addWidget(title)
         
+        status_label = QLabel("MIDI: mm out / mm in")
+        status_label.setFont(QFont("Arial", 10))
+        status_label.setStyleSheet("color: #0066CC;")
+        header_layout.addWidget(status_label)
+        
         header_layout.addStretch()
         
-        # MIDI Port selector
-        midi_layout = QHBoxLayout()
-        
-        midi_layout.addWidget(QLabel("MIDI Out:"))
-        self.output_port_combo = QComboBox()
-        self.output_port_combo.setStyleSheet(self._get_combo_stylesheet())
-        midi_layout.addWidget(self.output_port_combo)
-        
-        midi_layout.addWidget(QLabel("MIDI In:"))
-        self.input_port_combo = QComboBox()
-        self.input_port_combo.setStyleSheet(self._get_combo_stylesheet())
-        midi_layout.addWidget(self.input_port_combo)
-        
-        self.refresh_midi_ports()
-        
-        refresh_btn = QPushButton("🔄 Refresh")
-        refresh_btn.clicked.connect(self.refresh_midi_ports)
-        refresh_btn.setStyleSheet(self._get_button_stylesheet())
-        midi_layout.addWidget(refresh_btn)
-        
-        connect_btn = QPushButton("🔌 Connect")
-        connect_btn.clicked.connect(self.setup_midi)
-        connect_btn.setStyleSheet(self._get_button_stylesheet())
-        midi_layout.addWidget(connect_btn)
-        
-        header_layout.addLayout(midi_layout)
         main_layout.addLayout(header_layout)
         
         # === FADERS SECTION ===
@@ -368,37 +347,26 @@ class MotorMixEmulator(QMainWindow):
             self.statusBar().showMessage(f"Error listing MIDI ports: {e}")
     
     def setup_midi(self):
-        """Setup MIDI output and input"""
+        """Setup MIDI output and input with automatic virtual ports"""
         try:
-            # Setup output
+            # Setup output - always create virtual port "mm out"
             if self.midiout:
                 del self.midiout
             
             self.midiout = rtmidi.MidiOut()
-            port_name = self.output_port_combo.currentText()
+            self.midiout.open_virtual_port("mm out")
+            self.midi_config.output_port = "mm out"
             
-            ports = self.midiout.get_ports()
-            if ports and port_name != "(Virtual Port)":
-                for i, port in enumerate(ports):
-                    if port_name in port:
-                        self.midiout.open_port(i)
-                        break
-            else:
-                self.midiout.open_virtual_port("Motor Mix Emulator Output")
-            
-            self.midi_config.output_port = port_name
-            
-            # Setup input thread
+            # Setup input thread - create virtual port "mm in"
             if self.midiin_thread:
                 self.midiin_thread.stop()
             
-            input_port = self.input_port_combo.currentText()
-            self.midiin_thread = MidiThread(input_port)
+            self.midiin_thread = MidiThread("mm in")
             self.midiin_thread.midi_received.connect(self.on_midi_received)
             self.midiin_thread.error.connect(self.on_midi_error)
             self.midiin_thread.start()
             
-            msg = f"✅ MIDI Connected - Out: {port_name} | In: {input_port}"
+            msg = f"✅ MIDI Connected - Out: mm out | In: mm in"
             self.statusBar().showMessage(msg)
             self._update_debug(msg)
         
