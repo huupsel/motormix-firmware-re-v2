@@ -249,14 +249,14 @@ class MotorMixEmulator(QMainWindow):
         midi_layout.addWidget(QLabel("MIDI Out:"))
         self.output_port_combo = QComboBox()
         self.output_port_combo.setStyleSheet(self._get_combo_stylesheet())
-        self.refresh_midi_ports()
         midi_layout.addWidget(self.output_port_combo)
         
         midi_layout.addWidget(QLabel("MIDI In:"))
         self.input_port_combo = QComboBox()
         self.input_port_combo.setStyleSheet(self._get_combo_stylesheet())
-        self.refresh_midi_ports()
         midi_layout.addWidget(self.input_port_combo)
+        
+        self.refresh_midi_ports()
         
         refresh_btn = QPushButton("🔄 Refresh")
         refresh_btn.clicked.connect(self.refresh_midi_ports)
