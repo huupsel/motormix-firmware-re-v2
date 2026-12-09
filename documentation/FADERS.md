@@ -31,13 +31,15 @@ The Motormix features **8 motorized faders** that:
 
 ### Key Locations
 
-| Address | Component | Purpose |
-|---------|-----------|---------|
-| 0x27ac  | Fader Scanner | Main fader scanning function |
-| 0x9b18  | ADC Controller | ADC multiplexer & data handler |
-| RAM 0x58 | Fader Index | Current fader being read (0-7) |
-| RAM 0x59-0x60 | Fader Values | 8 bytes for fader ADC readings |
-| RAM 0x61-0x68 | Motor State | Motor control data per fader |
+| Address | Component | Purpose | Status |
+|---------|-----------|---------|--------|
+| 0x27ac  | Fader Scanner Wrapper | Main dispatcher for fader scanning | ✅ Analyzed |
+| 0x9b18  | ADC Controller | ADC multiplexer & CC output handler | ✅ Analyzed |
+| 0xB021  | CC 0 Handler | Fader 1 MSB output location | 📌 Located |
+| 0x89C3  | CC 4 Handler | Fader 5 MSB output location | 📌 Located |
+| RAM 0x58 | Fader Index | Current fader being read (0-7) | ✅ Mapped |
+| RAM 0x59-0x60 | Fader ADC Values | 8 bytes for fader readings | ✅ Mapped |
+| RAM 0x61-0x68 | Motor State | Motor control data per fader | ✅ Mapped |
 
 ### Firmware Flow
 
@@ -87,28 +89,68 @@ The Motormix features **8 motorized faders** that:
 
 ### Output Format
 
-**Fader Movement → CC Message**
+**Fader Movement → CC Messages (14-bit)**
 
+**MSB (Coarse) Message:**
 ```
-B0 0C [CC] [Value]
-│  │  │   └─ Fader value (0-127)
-│  │  └────── CC number (7-14)
-│  └────────── Control Change
+B0 [MSB_CC] [Value]
+│  │        └─ Fader value MSB (0-127)
+│  └────────── CC 0x00-0x07 (Fader 1-8 MSB)
 └──────────── Channel 1 (B0)
 ```
 
-### CC Mapping
+**LSB (Fine) Message:**
+```
+B0 [LSB_CC] [Value]
+│  │        └─ Fader value LSB (0-127)
+│  └────────── CC 0x20-0x27 (Fader 1-8 LSB)
+└──────────── Channel 1 (B0)
+```
 
-| Fader | CC # | Standard MIDI | Purpose |
-|-------|------|---------------|---------|
-| 1 | 0x07 | 7 | Volume (Standard) |
-| 2 | 0x08 | 8 | Balance |
-| 3 | 0x09 | 9 | Pan |
-| 4 | 0x0A | 10 | Pan Fine |
-| 5 | 0x0B | 11 | Expression |
-| 6 | 0x0C | 12 | Effect Control 1 |
-| 7 | 0x0D | 13 | Effect Control 2 |
-| 8 | 0x0E | 14 | Generic Slider |
+Example: Fader 1 at 50% position
+```
+B0 00 40    ← MSB: CC 0x00, value 0x40 (64 = 50%)
+B0 20 00    ← LSB: CC 0x20, value 0x00 (fine adjust)
+```
+
+**Fader Touch Sensor → CC Message**
+
+```
+B0 0F [00-07] 2F [40|00]
+│  │  │        │  └─ 0x40 = Pressed (ON), 0x00 = Released (OFF)
+│  │  │        └────── Constant 0x2F
+│  │  └──────────────── Fader number (0-7 for Fader 1-8)
+│  └──────────────────── CC 0x0F (Fader Touch)
+└────────────────────── Channel 1 (B0)
+```
+
+Example: Fader 3 touched
+```
+B0 0F 02 2F 40    ← Fader 3 (02) touched (pressed)
+B0 0F 02 2F 00    ← Fader 3 (02) released
+```
+
+### CC Mapping (14-bit)
+
+**Fader Movement** sends **MSB + LSB** pair for 14-bit resolution:
+
+| Fader | MSB CC | LSB CC | Purpose |
+|-------|--------|--------|---------|
+| 1 | 0x00 | 0x20 | Fader 1 Coarse + Fine |
+| 2 | 0x01 | 0x21 | Fader 2 Coarse + Fine |
+| 3 | 0x02 | 0x22 | Fader 3 Coarse + Fine |
+| 4 | 0x03 | 0x23 | Fader 4 Coarse + Fine |
+| 5 | 0x04 | 0x24 | Fader 5 Coarse + Fine |
+| 6 | 0x05 | 0x25 | Fader 6 Coarse + Fine |
+| 7 | 0x06 | 0x26 | Fader 7 Coarse + Fine |
+| 8 | 0x07 | 0x27 | Fader 8 Coarse + Fine |
+
+**Fader Touch (Contact Sensor)** sends single CC:
+
+| Fader | CC | Message |
+|-------|----|---------| 
+| 1-8 | 0x0F | B0-0F-(00thru07)-2F-40 (pressed) |
+| 1-8 | 0x0F | B0-0F-(00thru07)-2F-00 (released) |
 
 ### Message Timing
 - **Scan Interval**: Timer-driven (likely 50ms or 200ms)
@@ -214,38 +256,40 @@ Motor UP   Motor DOWN
 
 ### Level 1 (Easy) - Parameter Changes
 
-1. **Change CC Range** (0x27ac context)
-   - Modify CC number mapping (currently 7-14)
+1. **Change CC Range** (0xB021, 0x89C3 context)
+   - Modify CC number for each fader output (currently 0x00-0x07, 0x20-0x27)
    - Use different CC for each fader
 
-2. **Adjust ADC Timing** (0x27ac)
-   - Change scan interval
+2. **Adjust ADC Timing** (0x27ac wrapper)
+   - Change scan interval (timer interrupt frequency)
    - Change cycle pattern (round-robin vs priority)
 
-3. **Resolution Scaling** (0x9b18)
+3. **Resolution Scaling** (0x9b18 ADC handler)
    - Apply gain/offset to ADC values
-   - 8-bit to 7-bit conversion formula
+   - 14-bit to 7-bit conversion formula (MSB+LSB split)
 
 ### Level 2 (Medium) - Mapping Changes
 
-1. **Fader-to-CC Remapping** (0x27ac output)
+1. **Fader-to-CC Remapping** (0xB021, 0x89C3 output locations)
    - Reorder which fader controls which CC
    - Add custom CC sequence
+   - Swap MSB/LSB assignment
 
-2. **Motor Feedback Tuning** (Motor control section)
+2. **Motor Feedback Tuning** (Motor control section in 0x9b18)
    - Adjust motor speed/acceleration
    - Modify hysteresis for target matching
 
-3. **Multi-Fader Grouping** (0x27ac)
+3. **Multi-Fader Grouping** (0x27ac dispatcher)
    - Combine fader values
    - Send grouped CC messages
+   - Create fader follower mode
 
 ### Level 3 (Hard) - Algorithm Changes
 
-1. **Custom ADC Processing** (0x9b18)
+1. **Custom ADC Processing** (0x9b18 handler)
    - Replace multiplexer with custom sampling
    - Implement different debounce algorithm
-   - Add non-linear response curve
+   - Add non-linear response curve (velocity-sensitive)
 
 2. **Motor Control Redesign** (Motor section)
    - Replace closed-loop with open-loop
