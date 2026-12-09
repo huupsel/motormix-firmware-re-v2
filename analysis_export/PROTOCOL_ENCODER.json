@@ -1,0 +1,20 @@
+{
+  "type": "ENCODER PROTOCOL",
+  "protocol_type": "Rotary encoder with interrupt-driven state machine",
+  "patterns_found": [
+    [
+      "Direct port register access (encoder pins)",
+      7921
+    ],
+    [
+      "Timer/counter operations (encoder timing)",
+      277
+    ],
+    [
+      "Conditional jumps (encoder state machine)",
+      288
+    ]
+  ],
+  "firmware_size": 65536,
+  "notes": "Encoders use port register reads and timer interrupts"
+}

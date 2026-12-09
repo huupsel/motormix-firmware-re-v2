@@ -1,0 +1,11 @@
+{
+  "total_size": 65536,
+  "size_hex": "0x10000",
+  "movc_instructions": 87,
+  "div_instructions": 67,
+  "reti_instructions": 1667,
+  "lcall_instructions": 2513,
+  "ljmp_instructions": 674,
+  "acall_instructions": 2160,
+  "ajmp_instructions": 21861
+}

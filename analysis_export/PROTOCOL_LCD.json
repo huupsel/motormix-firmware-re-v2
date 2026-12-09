@@ -1,0 +1,43 @@
+{
+  "type": "LCD PROTOCOL",
+  "protocol_type": "HD44780-compatible parallel interface",
+  "patterns_found": [
+    [
+      56,
+      "Function Set (8-bit, 2 lines, 5x8 font)",
+      80
+    ],
+    [
+      12,
+      "Display ON, Cursor OFF, Blink OFF",
+      153
+    ],
+    [
+      6,
+      "Entry Mode Set (increment cursor, no shift)",
+      234
+    ],
+    [
+      1,
+      "Clear Display",
+      486
+    ],
+    [
+      2,
+      "Return Home",
+      674
+    ],
+    [
+      128,
+      "Set DDRAM Address (line 1, pos 0)",
+      107
+    ],
+    [
+      192,
+      "Set DDRAM Address (line 2, pos 0)",
+      288
+    ]
+  ],
+  "firmware_size": 65536,
+  "notes": "LCD uses command bytes followed by data bytes"
+}

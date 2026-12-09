@@ -1,0 +1,1402 @@
+[
+  {
+    "hex": "00000000",
+    "ascii": "....",
+    "length": 4,
+    "occurrences": 14113,
+    "first_offset": "0x0003",
+    "all_offsets": [
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0007"
+    ]
+  },
+  {
+    "hex": "0000000000",
+    "ascii": ".....",
+    "length": 5,
+    "occurrences": 14060,
+    "first_offset": "0x0003",
+    "all_offsets": [
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x000E"
+    ]
+  },
+  {
+    "hex": "000000000000",
+    "ascii": "......",
+    "length": 6,
+    "occurrences": 14021,
+    "first_offset": "0x0003",
+    "all_offsets": [
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x000E",
+      "0x000F"
+    ]
+  },
+  {
+    "hex": "00000000000000",
+    "ascii": ".......",
+    "length": 7,
+    "occurrences": 13990,
+    "first_offset": "0x0003",
+    "all_offsets": [
+      "0x0003",
+      "0x0004",
+      "0x000E",
+      "0x000F",
+      "0x0010"
+    ]
+  },
+  {
+    "hex": "0000000000000000",
+    "ascii": "........",
+    "length": 8,
+    "occurrences": 13964,
+    "first_offset": "0x0003",
+    "all_offsets": [
+      "0x0003",
+      "0x000E",
+      "0x000F",
+      "0x0010",
+      "0x0011"
+    ]
+  },
+  {
+    "hex": "000000000000000000",
+    "ascii": ".........",
+    "length": 9,
+    "occurrences": 13941,
+    "first_offset": "0x000E",
+    "all_offsets": [
+      "0x000E",
+      "0x000F",
+      "0x0010",
+      "0x0011",
+      "0x0012"
+    ]
+  },
+  {
+    "hex": "00000000000000000000",
+    "ascii": "..........",
+    "length": 10,
+    "occurrences": 13920,
+    "first_offset": "0x000E",
+    "all_offsets": [
+      "0x000E",
+      "0x000F",
+      "0x0010",
+      "0x0011",
+      "0x0012"
+    ]
+  },
+  {
+    "hex": "0000000000000000000000",
+    "ascii": "...........",
+    "length": 11,
+    "occurrences": 13900,
+    "first_offset": "0x000E",
+    "all_offsets": [
+      "0x000E",
+      "0x000F",
+      "0x0010",
+      "0x0011",
+      "0x0012"
+    ]
+  },
+  {
+    "hex": "000000000000000000000000",
+    "ascii": "............",
+    "length": 12,
+    "occurrences": 13880,
+    "first_offset": "0x000E",
+    "all_offsets": [
+      "0x000E",
+      "0x000F",
+      "0x0010",
+      "0x0011",
+      "0x0012"
+    ]
+  },
+  {
+    "hex": "00000000000000000000000000",
+    "ascii": ".............",
+    "length": 13,
+    "occurrences": 13862,
+    "first_offset": "0x000E",
+    "all_offsets": [
+      "0x000E",
+      "0x000F",
+      "0x0010",
+      "0x0011",
+      "0x0012"
+    ]
+  },
+  {
+    "hex": "0000000000000000000000000000",
+    "ascii": "..............",
+    "length": 14,
+    "occurrences": 13846,
+    "first_offset": "0x000E",
+    "all_offsets": [
+      "0x000E",
+      "0x000F",
+      "0x0010",
+      "0x0011",
+      "0x0012"
+    ]
+  },
+  {
+    "hex": "000000000000000000000000000000",
+    "ascii": "...............",
+    "length": 15,
+    "occurrences": 13830,
+    "first_offset": "0x000E",
+    "all_offsets": [
+      "0x000E",
+      "0x000F",
+      "0x0010",
+      "0x0011",
+      "0x0012"
+    ]
+  },
+  {
+    "hex": "20202020",
+    "ascii": "    ",
+    "length": 4,
+    "occurrences": 4792,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "2020202020",
+    "ascii": "     ",
+    "length": 5,
+    "occurrences": 4456,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "202020202020",
+    "ascii": "      ",
+    "length": 6,
+    "occurrences": 4207,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "20202020202020",
+    "ascii": "       ",
+    "length": 7,
+    "occurrences": 3995,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "2020202020202020",
+    "ascii": "        ",
+    "length": 8,
+    "occurrences": 3796,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "202020202020202020",
+    "ascii": "         ",
+    "length": 9,
+    "occurrences": 3608,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "20202020202020202020",
+    "ascii": "          ",
+    "length": 10,
+    "occurrences": 3431,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "2020202020202020202020",
+    "ascii": "           ",
+    "length": 11,
+    "occurrences": 3259,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "202020202020202020202020",
+    "ascii": "            ",
+    "length": 12,
+    "occurrences": 3094,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "20202020202020202020202020",
+    "ascii": "             ",
+    "length": 13,
+    "occurrences": 2936,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "2020202020202020202020202020",
+    "ascii": "              ",
+    "length": 14,
+    "occurrences": 2784,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "202020202020202020202020202020",
+    "ascii": "               ",
+    "length": 15,
+    "occurrences": 2639,
+    "first_offset": "0x3FBC",
+    "all_offsets": [
+      "0x3FBC",
+      "0x3FBD",
+      "0x3FBE",
+      "0x3FBF",
+      "0x3FC0"
+    ]
+  },
+  {
+    "hex": "2d2d2d2d",
+    "ascii": "----",
+    "length": 4,
+    "occurrences": 283,
+    "first_offset": "0x46EE",
+    "all_offsets": [
+      "0x46EE",
+      "0x46EF",
+      "0x46F0",
+      "0x46F1",
+      "0x46F2"
+    ]
+  },
+  {
+    "hex": "2d2d2d2d2d",
+    "ascii": "-----",
+    "length": 5,
+    "occurrences": 229,
+    "first_offset": "0x46EE",
+    "all_offsets": [
+      "0x46EE",
+      "0x46EF",
+      "0x46F0",
+      "0x46F1",
+      "0x46F2"
+    ]
+  },
+  {
+    "hex": "c2af75a0",
+    "ascii": "..u.",
+    "length": 4,
+    "occurrences": 211,
+    "first_offset": "0x017A",
+    "all_offsets": [
+      "0x017A",
+      "0x01EB",
+      "0x0212",
+      "0x0234",
+      "0x0283"
+    ]
+  },
+  {
+    "hex": "2d2d2d2d2d2d",
+    "ascii": "------",
+    "length": 6,
+    "occurrences": 192,
+    "first_offset": "0x46EE",
+    "all_offsets": [
+      "0x46EE",
+      "0x46EF",
+      "0x46F0",
+      "0x46F1",
+      "0x470A"
+    ]
+  },
+  {
+    "hex": "75140090",
+    "ascii": "u...",
+    "length": 4,
+    "occurrences": 181,
+    "first_offset": "0x00EC",
+    "all_offsets": [
+      "0x00EC",
+      "0x0188",
+      "0x0274",
+      "0x04AD",
+      "0x14B9"
+    ]
+  },
+  {
+    "hex": "2d2d2d2d2d2d2d",
+    "ascii": "-------",
+    "length": 7,
+    "occurrences": 156,
+    "first_offset": "0x46EE",
+    "all_offsets": [
+      "0x46EE",
+      "0x46EF",
+      "0x46F0",
+      "0x470A",
+      "0x470B"
+    ]
+  },
+  {
+    "hex": "202020ff",
+    "ascii": "   .",
+    "length": 4,
+    "occurrences": 155,
+    "first_offset": "0x4009",
+    "all_offsets": [
+      "0x4009",
+      "0x4069",
+      "0x4083",
+      "0x4088",
+      "0x408D"
+    ]
+  },
+  {
+    "hex": "20202020ff",
+    "ascii": "    .",
+    "length": 5,
+    "occurrences": 143,
+    "first_offset": "0x4008",
+    "all_offsets": [
+      "0x4008",
+      "0x4082",
+      "0x4087",
+      "0x4159",
+      "0x42BC"
+    ]
+  },
+  {
+    "hex": "2020202020ff",
+    "ascii": "     .",
+    "length": 6,
+    "occurrences": 134,
+    "first_offset": "0x4007",
+    "all_offsets": [
+      "0x4007",
+      "0x4502",
+      "0x45A4",
+      "0x45F5",
+      "0x4646"
+    ]
+  },
+  {
+    "hex": "202020202020ff",
+    "ascii": "      .",
+    "length": 7,
+    "occurrences": 128,
+    "first_offset": "0x4006",
+    "all_offsets": [
+      "0x4006",
+      "0x4501",
+      "0x45A3",
+      "0x45F4",
+      "0x4645"
+    ]
+  },
+  {
+    "hex": "20202020202020ff",
+    "ascii": "       .",
+    "length": 8,
+    "occurrences": 128,
+    "first_offset": "0x4005",
+    "all_offsets": [
+      "0x4005",
+      "0x4500",
+      "0x45A2",
+      "0x45F3",
+      "0x4644"
+    ]
+  },
+  {
+    "hex": "2020202020202020ff",
+    "ascii": "        .",
+    "length": 9,
+    "occurrences": 124,
+    "first_offset": "0x4004",
+    "all_offsets": [
+      "0x4004",
+      "0x44FF",
+      "0x45A1",
+      "0x45F2",
+      "0x4643"
+    ]
+  },
+  {
+    "hex": "2d2d2d2d2d2d2d2d",
+    "ascii": "--------",
+    "length": 8,
+    "occurrences": 122,
+    "first_offset": "0x46EE",
+    "all_offsets": [
+      "0x46EE",
+      "0x46EF",
+      "0x470A",
+      "0x470B",
+      "0x470C"
+    ]
+  },
+  {
+    "hex": "202020202020202020ff",
+    "ascii": "         .",
+    "length": 10,
+    "occurrences": 117,
+    "first_offset": "0x4003",
+    "all_offsets": [
+      "0x4003",
+      "0x44FE",
+      "0x45A0",
+      "0x45F1",
+      "0x4642"
+    ]
+  },
+  {
+    "hex": "20202020202020202020ff",
+    "ascii": "          .",
+    "length": 11,
+    "occurrences": 117,
+    "first_offset": "0x4002",
+    "all_offsets": [
+      "0x4002",
+      "0x44FD",
+      "0x459F",
+      "0x45F0",
+      "0x4641"
+    ]
+  },
+  {
+    "hex": "2020202020202020202020ff",
+    "ascii": "           .",
+    "length": 12,
+    "occurrences": 115,
+    "first_offset": "0x4001",
+    "all_offsets": [
+      "0x4001",
+      "0x44FC",
+      "0x459E",
+      "0x45EF",
+      "0x4691"
+    ]
+  },
+  {
+    "hex": "202020202020202020202020ff",
+    "ascii": "            .",
+    "length": 13,
+    "occurrences": 113,
+    "first_offset": "0x4000",
+    "all_offsets": [
+      "0x4000",
+      "0x44FB",
+      "0x459D",
+      "0x45EE",
+      "0x4690"
+    ]
+  },
+  {
+    "hex": "20202020202020202020202020ff",
+    "ascii": "             .",
+    "length": 14,
+    "occurrences": 109,
+    "first_offset": "0x3FFF",
+    "all_offsets": [
+      "0x3FFF",
+      "0x44FA",
+      "0x459C",
+      "0x45ED",
+      "0x468F"
+    ]
+  },
+  {
+    "hex": "2020202020202020202020202020ff",
+    "ascii": "              .",
+    "length": 15,
+    "occurrences": 104,
+    "first_offset": "0x3FFE",
+    "all_offsets": [
+      "0x3FFE",
+      "0x44F9",
+      "0x459B",
+      "0x45EC",
+      "0x468E"
+    ]
+  },
+  {
+    "hex": "123c4d75",
+    "ascii": ".<Mu",
+    "length": 4,
+    "occurrences": 90,
+    "first_offset": "0x00F2",
+    "all_offsets": [
+      "0x00F2",
+      "0x04BE",
+      "0x14BF",
+      "0x14D5",
+      "0x2B31"
+    ]
+  },
+  {
+    "hex": "2d2d2d2d2d2d2d2d2d",
+    "ascii": "---------",
+    "length": 9,
+    "occurrences": 90,
+    "first_offset": "0x46EE",
+    "all_offsets": [
+      "0x46EE",
+      "0x470A",
+      "0x470B",
+      "0x470C",
+      "0x470D"
+    ]
+  },
+  {
+    "hex": "75580f75",
+    "ascii": "uX.u",
+    "length": 4,
+    "occurrences": 81,
+    "first_offset": "0x0349",
+    "all_offsets": [
+      "0x0349",
+      "0x094A",
+      "0x096B",
+      "0x123D",
+      "0x129D"
+    ]
+  },
+  {
+    "hex": "425b7559",
+    "ascii": "B[uY",
+    "length": 4,
+    "occurrences": 77,
+    "first_offset": "0x2016",
+    "all_offsets": [
+      "0x2016",
+      "0x2025",
+      "0x2034",
+      "0x2043",
+      "0x2052"
+    ]
+  },
+  {
+    "hex": "2020ff20",
+    "ascii": "  . ",
+    "length": 4,
+    "occurrences": 76,
+    "first_offset": "0x4084",
+    "all_offsets": [
+      "0x4084",
+      "0x415B",
+      "0x41EC",
+      "0x42BE",
+      "0x42FA"
+    ]
+  },
+  {
+    "hex": "5a2f755b",
+    "ascii": "Z/u[",
+    "length": 4,
+    "occurrences": 72,
+    "first_offset": "0x02BE",
+    "all_offsets": [
+      "0x02BE",
+      "0x02E8",
+      "0x0350",
+      "0x0D4F",
+      "0x0E7B"
+    ]
+  },
+  {
+    "hex": "2e2e2e2e",
+    "ascii": "....",
+    "length": 4,
+    "occurrences": 71,
+    "first_offset": "0xC0CA",
+    "all_offsets": [
+      "0xC0CA",
+      "0xC0CB",
+      "0xC0CC",
+      "0xC0CD",
+      "0xC0CE"
+    ]
+  },
+  {
+    "hex": "c2d3d2d4",
+    "ascii": "....",
+    "length": 4,
+    "occurrences": 68,
+    "first_offset": "0x0172",
+    "all_offsets": [
+      "0x0172",
+      "0x0374",
+      "0x0397",
+      "0x03BD",
+      "0x0434"
+    ]
+  },
+  {
+    "hex": "20746f20",
+    "ascii": " to ",
+    "length": 4,
+    "occurrences": 68,
+    "first_offset": "0x4550",
+    "all_offsets": [
+      "0x4550",
+      "0x4572",
+      "0x4593",
+      "0x45E4",
+      "0x486C"
+    ]
+  },
+  {
+    "hex": "202020ff20",
+    "ascii": "   . ",
+    "length": 5,
+    "occurrences": 68,
+    "first_offset": "0x4083",
+    "all_offsets": [
+      "0x4083",
+      "0x415A",
+      "0x42BD",
+      "0x42F9",
+      "0x435D"
+    ]
+  },
+  {
+    "hex": "580f7559",
+    "ascii": "X.uY",
+    "length": 4,
+    "occurrences": 67,
+    "first_offset": "0x034A",
+    "all_offsets": [
+      "0x034A",
+      "0x094B",
+      "0x096C",
+      "0x123E",
+      "0x129E"
+    ]
+  },
+  {
+    "hex": "535bf042",
+    "ascii": "S[.B",
+    "length": 4,
+    "occurrences": 67,
+    "first_offset": "0x2013",
+    "all_offsets": [
+      "0x2013",
+      "0x2022",
+      "0x2031",
+      "0x2040",
+      "0x204F"
+    ]
+  },
+  {
+    "hex": "5bf0425b",
+    "ascii": "[.B[",
+    "length": 4,
+    "occurrences": 67,
+    "first_offset": "0x2014",
+    "all_offsets": [
+      "0x2014",
+      "0x2023",
+      "0x2032",
+      "0x2041",
+      "0x2050"
+    ]
+  },
+  {
+    "hex": "f0425b75",
+    "ascii": ".B[u",
+    "length": 4,
+    "occurrences": 67,
+    "first_offset": "0x2015",
+    "all_offsets": [
+      "0x2015",
+      "0x2024",
+      "0x2033",
+      "0x2042",
+      "0x2051"
+    ]
+  },
+  {
+    "hex": "75580f7559",
+    "ascii": "uX.uY",
+    "length": 5,
+    "occurrences": 67,
+    "first_offset": "0x0349",
+    "all_offsets": [
+      "0x0349",
+      "0x094A",
+      "0x096B",
+      "0x123D",
+      "0x129D"
+    ]
+  },
+  {
+    "hex": "535bf0425b",
+    "ascii": "S[.B[",
+    "length": 5,
+    "occurrences": 67,
+    "first_offset": "0x2013",
+    "all_offsets": [
+      "0x2013",
+      "0x2022",
+      "0x2031",
+      "0x2040",
+      "0x204F"
+    ]
+  },
+  {
+    "hex": "5bf0425b75",
+    "ascii": "[.B[u",
+    "length": 5,
+    "occurrences": 67,
+    "first_offset": "0x2014",
+    "all_offsets": [
+      "0x2014",
+      "0x2023",
+      "0x2032",
+      "0x2041",
+      "0x2050"
+    ]
+  },
+  {
+    "hex": "f0425b7559",
+    "ascii": ".B[uY",
+    "length": 5,
+    "occurrences": 67,
+    "first_offset": "0x2015",
+    "all_offsets": [
+      "0x2015",
+      "0x2024",
+      "0x2033",
+      "0x2042",
+      "0x2051"
+    ]
+  },
+  {
+    "hex": "535bf0425b75",
+    "ascii": "S[.B[u",
+    "length": 6,
+    "occurrences": 67,
+    "first_offset": "0x2013",
+    "all_offsets": [
+      "0x2013",
+      "0x2022",
+      "0x2031",
+      "0x2040",
+      "0x204F"
+    ]
+  },
+  {
+    "hex": "5bf0425b7559",
+    "ascii": "[.B[uY",
+    "length": 6,
+    "occurrences": 67,
+    "first_offset": "0x2014",
+    "all_offsets": [
+      "0x2014",
+      "0x2023",
+      "0x2032",
+      "0x2041",
+      "0x2050"
+    ]
+  },
+  {
+    "hex": "535bf0425b7559",
+    "ascii": "S[.B[uY",
+    "length": 7,
+    "occurrences": 67,
+    "first_offset": "0x2013",
+    "all_offsets": [
+      "0x2013",
+      "0x2022",
+      "0x2031",
+      "0x2040",
+      "0x204F"
+    ]
+  },
+  {
+    "hex": "d2d3c2d4",
+    "ascii": "....",
+    "length": 4,
+    "occurrences": 66,
+    "first_offset": "0x01A8",
+    "all_offsets": [
+      "0x01A8",
+      "0x044A",
+      "0x0469",
+      "0x0F01",
+      "0x0F2B"
+    ]
+  },
+  {
+    "hex": "755a2f75",
+    "ascii": "uZ/u",
+    "length": 4,
+    "occurrences": 66,
+    "first_offset": "0x02BD",
+    "all_offsets": [
+      "0x02BD",
+      "0x02E7",
+      "0x034F",
+      "0x0D4E",
+      "0x0E7A"
+    ]
+  },
+  {
+    "hex": "755a2f755b",
+    "ascii": "uZ/u[",
+    "length": 5,
+    "occurrences": 66,
+    "first_offset": "0x02BD",
+    "all_offsets": [
+      "0x02BD",
+      "0x02E7",
+      "0x034F",
+      "0x0D4E",
+      "0x0E7A"
+    ]
+  },
+  {
+    "hex": "20202020ff20",
+    "ascii": "    . ",
+    "length": 6,
+    "occurrences": 64,
+    "first_offset": "0x4082",
+    "all_offsets": [
+      "0x4082",
+      "0x4159",
+      "0x42BC",
+      "0x42F8",
+      "0x435C"
+    ]
+  },
+  {
+    "hex": "ff202020",
+    "ascii": ".   ",
+    "length": 4,
+    "occurrences": 63,
+    "first_offset": "0x4068",
+    "all_offsets": [
+      "0x4068",
+      "0x406D",
+      "0x4072",
+      "0x4077",
+      "0x407C"
+    ]
+  },
+  {
+    "hex": "3c4d7505",
+    "ascii": "<Mu.",
+    "length": 4,
+    "occurrences": 62,
+    "first_offset": "0x00F3",
+    "all_offsets": [
+      "0x00F3",
+      "0x35DD",
+      "0x35ED",
+      "0x73EB",
+      "0x7B49"
+    ]
+  },
+  {
+    "hex": "123c4d7505",
+    "ascii": ".<Mu.",
+    "length": 5,
+    "occurrences": 62,
+    "first_offset": "0x00F2",
+    "all_offsets": [
+      "0x00F2",
+      "0x35DC",
+      "0x35EC",
+      "0x73EA",
+      "0x7B48"
+    ]
+  },
+  {
+    "hex": "122d0912",
+    "ascii": ".-..",
+    "length": 4,
+    "occurrences": 61,
+    "first_offset": "0x36AD",
+    "all_offsets": [
+      "0x36AD",
+      "0x8DCD",
+      "0x8DE6",
+      "0x8DFF",
+      "0x8E18"
+    ]
+  },
+  {
+    "hex": "2d2d2d2d2d2d2d2d2d2d",
+    "ascii": "----------",
+    "length": 10,
+    "occurrences": 60,
+    "first_offset": "0x470A",
+    "all_offsets": [
+      "0x470A",
+      "0x470B",
+      "0x470C",
+      "0x4EA0",
+      "0x4EA1"
+    ]
+  },
+  {
+    "hex": "e53fb43f",
+    "ascii": ".?.?",
+    "length": 4,
+    "occurrences": 59,
+    "first_offset": "0x3954",
+    "all_offsets": [
+      "0x3954",
+      "0x39B0",
+      "0x3B64",
+      "0x3B82",
+      "0x7769"
+    ]
+  },
+  {
+    "hex": "1f1f1f1f",
+    "ascii": "....",
+    "length": 4,
+    "occurrences": 59,
+    "first_offset": "0x6A85",
+    "all_offsets": [
+      "0x6A85",
+      "0x6A86",
+      "0x6A87",
+      "0x6A88",
+      "0x6A8D"
+    ]
+  },
+  {
+    "hex": "74b01287",
+    "ascii": "t...",
+    "length": 4,
+    "occurrences": 58,
+    "first_offset": "0x0355",
+    "all_offsets": [
+      "0x0355",
+      "0x1249",
+      "0x12AC",
+      "0x12BD",
+      "0x12CB"
+    ]
+  },
+  {
+    "hex": "b012877c",
+    "ascii": "...|",
+    "length": 4,
+    "occurrences": 58,
+    "first_offset": "0x0356",
+    "all_offsets": [
+      "0x0356",
+      "0x124A",
+      "0x12AD",
+      "0x12BE",
+      "0x12CC"
+    ]
+  },
+  {
+    "hex": "74b012877c",
+    "ascii": "t...|",
+    "length": 5,
+    "occurrences": 58,
+    "first_offset": "0x0355",
+    "all_offsets": [
+      "0x0355",
+      "0x1249",
+      "0x12AC",
+      "0x12BD",
+      "0x12CB"
+    ]
+  },
+  {
+    "hex": "2e2e2e2e2e",
+    "ascii": ".....",
+    "length": 5,
+    "occurrences": 58,
+    "first_offset": "0xC0CA",
+    "all_offsets": [
+      "0xC0CA",
+      "0xC0CB",
+      "0xC0CC",
+      "0xC0CD",
+      "0xC0CE"
+    ]
+  },
+  {
+    "hex": "72657373",
+    "ascii": "ress",
+    "length": 4,
+    "occurrences": 57,
+    "first_offset": "0x4531",
+    "all_offsets": [
+      "0x4531",
+      "0x4582",
+      "0x45D3",
+      "0x4624",
+      "0x485B"
+    ]
+  },
+  {
+    "hex": "2020202020ff20",
+    "ascii": "     . ",
+    "length": 7,
+    "occurrences": 57,
+    "first_offset": "0x45A4",
+    "all_offsets": [
+      "0x45A4",
+      "0x4646",
+      "0x4697",
+      "0x487D",
+      "0x4BF8"
+    ]
+  },
+  {
+    "hex": "20ff2020",
+    "ascii": " .  ",
+    "length": 4,
+    "occurrences": 56,
+    "first_offset": "0x4085",
+    "all_offsets": [
+      "0x4085",
+      "0x415C",
+      "0x41ED",
+      "0x42BF",
+      "0x42FB"
+    ]
+  },
+  {
+    "hex": "50726573",
+    "ascii": "Pres",
+    "length": 4,
+    "occurrences": 55,
+    "first_offset": "0x4530",
+    "all_offsets": [
+      "0x4530",
+      "0x4581",
+      "0x45D2",
+      "0x4623",
+      "0x485A"
+    ]
+  },
+  {
+    "hex": "65737320",
+    "ascii": "ess ",
+    "length": 4,
+    "occurrences": 55,
+    "first_offset": "0x4532",
+    "all_offsets": [
+      "0x4532",
+      "0x4583",
+      "0x45D4",
+      "0x4625",
+      "0x485C"
+    ]
+  },
+  {
+    "hex": "5072657373",
+    "ascii": "Press",
+    "length": 5,
+    "occurrences": 55,
+    "first_offset": "0x4530",
+    "all_offsets": [
+      "0x4530",
+      "0x4581",
+      "0x45D2",
+      "0x4623",
+      "0x485A"
+    ]
+  },
+  {
+    "hex": "7265737320",
+    "ascii": "ress ",
+    "length": 5,
+    "occurrences": 55,
+    "first_offset": "0x4531",
+    "all_offsets": [
+      "0x4531",
+      "0x4582",
+      "0x45D3",
+      "0x4624",
+      "0x485B"
+    ]
+  },
+  {
+    "hex": "22751400",
+    "ascii": "\"u..",
+    "length": 4,
+    "occurrences": 54,
+    "first_offset": "0x0187",
+    "all_offsets": [
+      "0x0187",
+      "0x0273",
+      "0x04AC",
+      "0x14CE",
+      "0x1A2A"
+    ]
+  },
+  {
+    "hex": "2020ff2020",
+    "ascii": "  .  ",
+    "length": 5,
+    "occurrences": 54,
+    "first_offset": "0x4084",
+    "all_offsets": [
+      "0x4084",
+      "0x415B",
+      "0x41EC",
+      "0x42BE",
+      "0x42FA"
+    ]
+  },
+  {
+    "hex": "507265737320",
+    "ascii": "Press ",
+    "length": 6,
+    "occurrences": 54,
+    "first_offset": "0x4530",
+    "all_offsets": [
+      "0x4530",
+      "0x4581",
+      "0x45D2",
+      "0x4623",
+      "0x485A"
+    ]
+  },
+  {
+    "hex": "2275140090",
+    "ascii": "\"u...",
+    "length": 5,
+    "occurrences": 53,
+    "first_offset": "0x0187",
+    "all_offsets": [
+      "0x0187",
+      "0x0273",
+      "0x04AC",
+      "0x14CE",
+      "0x1A2A"
+    ]
+  },
+  {
+    "hex": "202020202020ff20",
+    "ascii": "      . ",
+    "length": 8,
+    "occurrences": 53,
+    "first_offset": "0x45A3",
+    "all_offsets": [
+      "0x45A3",
+      "0x4645",
+      "0x4696",
+      "0x487C",
+      "0x4BF7"
+    ]
+  },
+  {
+    "hex": "20202020202020ff20",
+    "ascii": "       . ",
+    "length": 9,
+    "occurrences": 53,
+    "first_offset": "0x45A2",
+    "all_offsets": [
+      "0x45A2",
+      "0x4644",
+      "0x4695",
+      "0x487B",
+      "0x4BF6"
+    ]
+  },
+  {
+    "hex": "20534849",
+    "ascii": " SHI",
+    "length": 4,
+    "occurrences": 52,
+    "first_offset": "0x4543",
+    "all_offsets": [
+      "0x4543",
+      "0x4586",
+      "0x45D7",
+      "0x4628",
+      "0x485F"
+    ]
+  },
+  {
+    "hex": "53484946",
+    "ascii": "SHIF",
+    "length": 4,
+    "occurrences": 52,
+    "first_offset": "0x4544",
+    "all_offsets": [
+      "0x4544",
+      "0x4587",
+      "0x45D8",
+      "0x4629",
+      "0x4860"
+    ]
+  },
+  {
+    "hex": "48494654",
+    "ascii": "HIFT",
+    "length": 4,
+    "occurrences": 52,
+    "first_offset": "0x4545",
+    "all_offsets": [
+      "0x4545",
+      "0x4588",
+      "0x45D9",
+      "0x462A",
+      "0x4861"
+    ]
+  },
+  {
+    "hex": "49465420",
+    "ascii": "IFT ",
+    "length": 4,
+    "occurrences": 52,
+    "first_offset": "0x4546",
+    "all_offsets": [
+      "0x4546",
+      "0x4589",
+      "0x45DA",
+      "0x462B",
+      "0x4862"
+    ]
+  },
+  {
+    "hex": "20ff202020",
+    "ascii": " .   ",
+    "length": 5,
+    "occurrences": 52,
+    "first_offset": "0x4085",
+    "all_offsets": [
+      "0x4085",
+      "0x415C",
+      "0x41ED",
+      "0x42BF",
+      "0x42FB"
+    ]
+  },
+  {
+    "hex": "2053484946",
+    "ascii": " SHIF",
+    "length": 5,
+    "occurrences": 52,
+    "first_offset": "0x4543",
+    "all_offsets": [
+      "0x4543",
+      "0x4586",
+      "0x45D7",
+      "0x4628",
+      "0x485F"
+    ]
+  },
+  {
+    "hex": "5348494654",
+    "ascii": "SHIFT",
+    "length": 5,
+    "occurrences": 52,
+    "first_offset": "0x4544",
+    "all_offsets": [
+      "0x4544",
+      "0x4587",
+      "0x45D8",
+      "0x4629",
+      "0x4860"
+    ]
+  },
+  {
+    "hex": "4849465420",
+    "ascii": "HIFT ",
+    "length": 5,
+    "occurrences": 52,
+    "first_offset": "0x4545",
+    "all_offsets": [
+      "0x4545",
+      "0x4588",
+      "0x45D9",
+      "0x462A",
+      "0x4861"
+    ]
+  }
+]

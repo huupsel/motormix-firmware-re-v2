@@ -1,0 +1,3587 @@
+[
+  {
+    "offset": "0x0080",
+    "value": "CM LABS Motor Mix by CARL MALONE (c) 1998-2003Version 2.02 u",
+    "length": 60
+  },
+  {
+    "offset": "0x00DE",
+    "value": "4buW",
+    "length": 4
+  },
+  {
+    "offset": "0x01B4",
+    "value": "\\UJ`",
+    "length": 4
+  },
+  {
+    "offset": "0x027B",
+    "value": "<M\"t",
+    "length": 4
+  },
+  {
+    "offset": "0x02BC",
+    "value": "YuZ/u[@",
+    "length": 7
+  },
+  {
+    "offset": "0x02C7",
+    "value": "\\BWd",
+    "length": 4
+  },
+  {
+    "offset": "0x02E6",
+    "value": "YuZ/u[@",
+    "length": 7
+  },
+  {
+    "offset": "0x02F1",
+    "value": "\\BWd",
+    "length": 4
+  },
+  {
+    "offset": "0x0316",
+    "value": " \"#%&()+,./1111111111",
+    "length": 21
+  },
+  {
+    "offset": "0x034F",
+    "value": "uZ/u[Bt",
+    "length": 7
+  },
+  {
+    "offset": "0x0359",
+    "value": "|\" X",
+    "length": 4
+  },
+  {
+    "offset": "0x03D2",
+    "value": "UJ`$",
+    "length": 4
+  },
+  {
+    "offset": "0x0476",
+    "value": "K,\"t",
+    "length": 4
+  },
+  {
+    "offset": "0x04B6",
+    "value": ")d0X",
+    "length": 4
+  },
+  {
+    "offset": "0x04BF",
+    "value": "<Mu3",
+    "length": 4
+  },
+  {
+    "offset": "0x05AD",
+    "value": "x,y7",
+    "length": 4
+  },
+  {
+    "offset": "0x06F8",
+    "value": "P\"0X",
+    "length": 4
+  },
+  {
+    "offset": "0x070C",
+    "value": "XuYHuZA",
+    "length": 7
+  },
+  {
+    "offset": "0x0723",
+    "value": "^\"0D",
+    "length": 4
+  },
+  {
+    "offset": "0x0863",
+    "value": "XuYLuZO",
+    "length": 7
+  },
+  {
+    "offset": "0x0887",
+    "value": "XuYHuZ",
+    "length": 6
+  },
+  {
+    "offset": "0x089E",
+    "value": "1\"0D",
+    "length": 4
+  },
+  {
+    "offset": "0x0936",
+    "value": "XuYLuZ",
+    "length": 6
+  },
+  {
+    "offset": "0x0999",
+    "value": "4 \"\"\" ",
+    "length": 6
+  },
+  {
+    "offset": "0x09B6",
+    "value": "ZT@p\"x",
+    "length": 6
+  },
+  {
+    "offset": "0x09D6",
+    "value": "c6Iu5",
+    "length": 5
+  },
+  {
+    "offset": "0x09F8",
+    "value": "c5Iu6",
+    "length": 5
+  },
+  {
+    "offset": "0x0A15",
+    "value": "ppqqrrssttuuvvww",
+    "length": 16
+  },
+  {
+    "offset": "0x0A33",
+    "value": "y z@u",
+    "length": 5
+  },
+  {
+    "offset": "0x0B4A",
+    "value": "CZ@0",
+    "length": 4
+  },
+  {
+    "offset": "0x0BB0",
+    "value": "CZ@0",
+    "length": 4
+  },
+  {
+    "offset": "0x0BE4",
+    "value": "ZT@p ",
+    "length": 5
+  },
+  {
+    "offset": "0x0C5A",
+    "value": ">\"0;",
+    "length": 4
+  },
+  {
+    "offset": "0x0C6B",
+    "value": "\"C1 \"",
+    "length": 5
+  },
+  {
+    "offset": "0x0D23",
+    "value": "u[`\"\"01",
+    "length": 7
+  },
+  {
+    "offset": "0x0D4D",
+    "value": "YuZ/u[@",
+    "length": 7
+  },
+  {
+    "offset": "0x0DB7",
+    "value": ")dC3",
+    "length": 4
+  },
+  {
+    "offset": "0x0DBF",
+    "value": " 3&0>",
+    "length": 5
+  },
+  {
+    "offset": "0x0E27",
+    "value": ")dC3",
+    "length": 4
+  },
+  {
+    "offset": "0x0E79",
+    "value": "YuZ/u[",
+    "length": 6
+  },
+  {
+    "offset": "0x0FB2",
+    "value": "\"u6su5wu-",
+    "length": 9
+  },
+  {
+    "offset": "0x0FBF",
+    "value": "u0fu1",
+    "length": 5
+  },
+  {
+    "offset": "0x1243",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x1275",
+    "value": "\"\"0P",
+    "length": 4
+  },
+  {
+    "offset": "0x12A7",
+    "value": "\\[C[@t",
+    "length": 6
+  },
+  {
+    "offset": "0x12B5",
+    "value": "]YuZ/u[Dt",
+    "length": 9
+  },
+  {
+    "offset": "0x12C5",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x12E0",
+    "value": "|\"S\\",
+    "length": 4
+  },
+  {
+    "offset": "0x12EB",
+    "value": "uZ/u[@t",
+    "length": 7
+  },
+  {
+    "offset": "0x12FA",
+    "value": "]YuZ/u[Dt",
+    "length": 9
+  },
+  {
+    "offset": "0x130A",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x131B",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x1330",
+    "value": "\\[C[@t",
+    "length": 6
+  },
+  {
+    "offset": "0x133E",
+    "value": "]YuZ/u[Dt",
+    "length": 9
+  },
+  {
+    "offset": "0x134E",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x138C",
+    "value": "\\[C[@t",
+    "length": 6
+  },
+  {
+    "offset": "0x139A",
+    "value": "]YuZ/u[Dt",
+    "length": 9
+  },
+  {
+    "offset": "0x13B7",
+    "value": "|\"S\\",
+    "length": 4
+  },
+  {
+    "offset": "0x13C2",
+    "value": "uZ/u[@t",
+    "length": 7
+  },
+  {
+    "offset": "0x13D1",
+    "value": "]YuZ/u[Dt",
+    "length": 9
+  },
+  {
+    "offset": "0x13E4",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x13F9",
+    "value": "\\[C[@t",
+    "length": 6
+  },
+  {
+    "offset": "0x1407",
+    "value": "]YuZ/u[Dt",
+    "length": 9
+  },
+  {
+    "offset": "0x1436",
+    "value": "\"0X30",
+    "length": 5
+  },
+  {
+    "offset": "0x1472",
+    "value": "XuYIuZ",
+    "length": 6
+  },
+  {
+    "offset": "0x14A2",
+    "value": "XuYIuZ",
+    "length": 6
+  },
+  {
+    "offset": "0x150C",
+    "value": "m[C[@",
+    "length": 5
+  },
+  {
+    "offset": "0x152B",
+    "value": "2t U",
+    "length": 4
+  },
+  {
+    "offset": "0x1547",
+    "value": "uZ/u[@",
+    "length": 6
+  },
+  {
+    "offset": "0x154F",
+    "value": "|\"0K",
+    "length": 4
+  },
+  {
+    "offset": "0x155D",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x156D",
+    "value": "x8y,z",
+    "length": 5
+  },
+  {
+    "offset": "0x163A",
+    "value": "uZ/ X",
+    "length": 5
+  },
+  {
+    "offset": "0x183D",
+    "value": "uZ/S[",
+    "length": 5
+  },
+  {
+    "offset": "0x18BC",
+    "value": "YuZ/u[@",
+    "length": 7
+  },
+  {
+    "offset": "0x18DE",
+    "value": "YuZ/u[",
+    "length": 6
+  },
+  {
+    "offset": "0x1A6C",
+    "value": "e^u_",
+    "length": 4
+  },
+  {
+    "offset": "0x1AF5",
+    "value": "\"\"05",
+    "length": 4
+  },
+  {
+    "offset": "0x1B84",
+    "value": "\"\"\"\"\"04",
+    "length": 7
+  },
+  {
+    "offset": "0x1C32",
+    "value": "6\"\"\"",
+    "length": 4
+  },
+  {
+    "offset": "0x1C70",
+    "value": ",T `",
+    "length": 4
+  },
+  {
+    "offset": "0x1CBC",
+    "value": "Cu,0",
+    "length": 4
+  },
+  {
+    "offset": "0x1CC8",
+    "value": "8\" 4",
+    "length": 4
+  },
+  {
+    "offset": "0x1CE9",
+    "value": "#####T`",
+    "length": 7
+  },
+  {
+    "offset": "0x1DE7",
+    "value": "ZT@p",
+    "length": 4
+  },
+  {
+    "offset": "0x1E31",
+    "value": "ZT@p",
+    "length": 4
+  },
+  {
+    "offset": "0x1E59",
+    "value": "e^u_",
+    "length": 4
+  },
+  {
+    "offset": "0x1E63",
+    "value": "ZT@p",
+    "length": 4
+  },
+  {
+    "offset": "0x1E8B",
+    "value": "e^u_",
+    "length": 4
+  },
+  {
+    "offset": "0x1EAD",
+    "value": "ZT@p",
+    "length": 4
+  },
+  {
+    "offset": "0x1EDF",
+    "value": "ZT@p",
+    "length": 4
+  },
+  {
+    "offset": "0x2016",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2025",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2034",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2043",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2052",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2061",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2076",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2085",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2094",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x20A3",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x20B8",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x20C7",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x20D6",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x20E5",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x20F4",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2103",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2118",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2127",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2136",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2145",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2154",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2163",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2178",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2187",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2196",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x21A5",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x21B4",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x21C3",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x21D8",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x21ED",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2202",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2217",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x222C",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2241",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2250",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x225F",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x226E",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x22A8",
+    "value": "- T `",
+    "length": 5
+  },
+  {
+    "offset": "0x22B5",
+    "value": "uZ/u[Ct",
+    "length": 7
+  },
+  {
+    "offset": "0x22C5",
+    "value": "- T p",
+    "length": 5
+  },
+  {
+    "offset": "0x22D2",
+    "value": "uZ/u[Ct",
+    "length": 7
+  },
+  {
+    "offset": "0x22EA",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2302",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x231A",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2332",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x234A",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2362",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x237A",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2392",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x23D4",
+    "value": "uZ/t",
+    "length": 4
+  },
+  {
+    "offset": "0x23F0",
+    "value": "uZ/t",
+    "length": 4
+  },
+  {
+    "offset": "0x2403",
+    "value": "\"u[@",
+    "length": 4
+  },
+  {
+    "offset": "0x240C",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2418",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2424",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2430",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x243C",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2448",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2454",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2460",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x246C",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2478",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x250F",
+    "value": "%&u[EuY",
+    "length": 7
+  },
+  {
+    "offset": "0x252F",
+    "value": "u[@uY",
+    "length": 5
+  },
+  {
+    "offset": "0x253C",
+    "value": "u[AuY",
+    "length": 5
+  },
+  {
+    "offset": "0x2549",
+    "value": "u[CuY",
+    "length": 5
+  },
+  {
+    "offset": "0x2556",
+    "value": "u[FuY",
+    "length": 5
+  },
+  {
+    "offset": "0x2563",
+    "value": "u[BuY",
+    "length": 5
+  },
+  {
+    "offset": "0x2570",
+    "value": "u[DuY",
+    "length": 5
+  },
+  {
+    "offset": "0x257D",
+    "value": "u[GuY",
+    "length": 5
+  },
+  {
+    "offset": "0x258A",
+    "value": "u[@uY",
+    "length": 5
+  },
+  {
+    "offset": "0x2597",
+    "value": "u[AuY",
+    "length": 5
+  },
+  {
+    "offset": "0x25A0",
+    "value": "\"u[BuY",
+    "length": 6
+  },
+  {
+    "offset": "0x25C5",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x25D4",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x25E3",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x25F2",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2601",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2609",
+    "value": "\"\"\"\"",
+    "length": 4
+  },
+  {
+    "offset": "0x2619",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2628",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2637",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2646",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x265B",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x266A",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2679",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2688",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2697",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x26A6",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x26B5",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x26C1",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x26E1",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x26F9",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2711",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x2720",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x272F",
+    "value": "B[uY",
+    "length": 4
+  },
+  {
+    "offset": "0x274C",
+    "value": "u[EuY",
+    "length": 5
+  },
+  {
+    "offset": "0x278C",
+    "value": "uZ/S[",
+    "length": 5
+  },
+  {
+    "offset": "0x28EA",
+    "value": "B4uX",
+    "length": 4
+  },
+  {
+    "offset": "0x28F2",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x2917",
+    "value": "uZ/u[A",
+    "length": 6
+  },
+  {
+    "offset": "0x2984",
+    "value": ")N\"\"",
+    "length": 4
+  },
+  {
+    "offset": "0x29E3",
+    "value": "YuZ/u[",
+    "length": 6
+  },
+  {
+    "offset": "0x2A02",
+    "value": "\"03$uX",
+    "length": 6
+  },
+  {
+    "offset": "0x2A0C",
+    "value": "uZ/u[Gt",
+    "length": 7
+  },
+  {
+    "offset": "0x2A1D",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x2A30",
+    "value": "uZ/u[Ct",
+    "length": 7
+  },
+  {
+    "offset": "0x2A41",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x2A5B",
+    "value": "u-uX",
+    "length": 4
+  },
+  {
+    "offset": "0x2A63",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x2A79",
+    "value": "uZ/u[F",
+    "length": 6
+  },
+  {
+    "offset": "0x2A82",
+    "value": "3T p",
+    "length": 4
+  },
+  {
+    "offset": "0x2A88",
+    "value": "2tu2@",
+    "length": 5
+  },
+  {
+    "offset": "0x2A8E",
+    "value": "-uu-",
+    "length": 4
+  },
+  {
+    "offset": "0x2A9F",
+    "value": "uZ/u[A",
+    "length": 6
+  },
+  {
+    "offset": "0x2AB7",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x2AC7",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x2AD8",
+    "value": "uZ/u[D",
+    "length": 6
+  },
+  {
+    "offset": "0x2AE8",
+    "value": "uZ/u[E",
+    "length": 6
+  },
+  {
+    "offset": "0x2B02",
+    "value": "uZ/u[F",
+    "length": 6
+  },
+  {
+    "offset": "0x2B23",
+    "value": "+CC3",
+    "length": 4
+  },
+  {
+    "offset": "0x2B32",
+    "value": "<Mun",
+    "length": 4
+  },
+  {
+    "offset": "0x2B6E",
+    "value": ",\"\"0G",
+    "length": 5
+  },
+  {
+    "offset": "0x2B84",
+    "value": "uZ/u[Gt",
+    "length": 7
+  },
+  {
+    "offset": "0x2BA4",
+    "value": "uZ/u[G",
+    "length": 6
+  },
+  {
+    "offset": "0x2BB3",
+    "value": ",pS3",
+    "length": 4
+  },
+  {
+    "offset": "0x2BE7",
+    "value": "4 uX",
+    "length": 4
+  },
+  {
+    "offset": "0x2BF2",
+    "value": "uZ/u[E",
+    "length": 6
+  },
+  {
+    "offset": "0x2C30",
+    "value": "uZ/u[Et",
+    "length": 7
+  },
+  {
+    "offset": "0x2C3C",
+    "value": "\"0D,",
+    "length": 4
+  },
+  {
+    "offset": "0x2C4D",
+    "value": "uZ/u[@t",
+    "length": 7
+  },
+  {
+    "offset": "0x2C60",
+    "value": "uZ/u[At",
+    "length": 7
+  },
+  {
+    "offset": "0x2C6A",
+    "value": "|\"S4",
+    "length": 4
+  },
+  {
+    "offset": "0x2C80",
+    "value": "uZ/u[At",
+    "length": 7
+  },
+  {
+    "offset": "0x2C8A",
+    "value": "|\"S4",
+    "length": 4
+  },
+  {
+    "offset": "0x2C99",
+    "value": "uZ/u[Et",
+    "length": 7
+  },
+  {
+    "offset": "0x2CF4",
+    "value": "uZ/u[Ft",
+    "length": 7
+  },
+  {
+    "offset": "0x2D7C",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x2D8D",
+    "value": "uZ/u[D",
+    "length": 6
+  },
+  {
+    "offset": "0x2D9B",
+    "value": "uZ/u[B",
+    "length": 6
+  },
+  {
+    "offset": "0x2DA9",
+    "value": "\"03?",
+    "length": 4
+  },
+  {
+    "offset": "0x2DF0",
+    "value": "`!S3",
+    "length": 4
+  },
+  {
+    "offset": "0x2E20",
+    "value": "<Mul",
+    "length": 4
+  },
+  {
+    "offset": "0x2EA3",
+    "value": "1#\"\"03",
+    "length": 6
+  },
+  {
+    "offset": "0x2EB2",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x2EB9",
+    "value": "\"0@\"",
+    "length": 4
+  },
+  {
+    "offset": "0x2EDD",
+    "value": "@\"uX",
+    "length": 4
+  },
+  {
+    "offset": "0x2EE5",
+    "value": "uZ/u[G",
+    "length": 6
+  },
+  {
+    "offset": "0x2EF8",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x2F0B",
+    "value": "uZ/u[@",
+    "length": 6
+  },
+  {
+    "offset": "0x2F14",
+    "value": "\"037",
+    "length": 4
+  },
+  {
+    "offset": "0x2F2F",
+    "value": "uZ/u[A0K",
+    "length": 8
+  },
+  {
+    "offset": "0x2F47",
+    "value": "uZ/u[@",
+    "length": 6
+  },
+  {
+    "offset": "0x2F60",
+    "value": "uZ/u[A",
+    "length": 6
+  },
+  {
+    "offset": "0x2F73",
+    "value": "uZ/u[@S4",
+    "length": 8
+  },
+  {
+    "offset": "0x2FB4",
+    "value": "SZ/u[D",
+    "length": 6
+  },
+  {
+    "offset": "0x2FC7",
+    "value": "SZ/u[A",
+    "length": 6
+  },
+  {
+    "offset": "0x2FDB",
+    "value": "\"03S",
+    "length": 4
+  },
+  {
+    "offset": "0x305A",
+    "value": "SZ/u[B",
+    "length": 6
+  },
+  {
+    "offset": "0x306E",
+    "value": "\"03d",
+    "length": 4
+  },
+  {
+    "offset": "0x3082",
+    "value": "\"0B'u",
+    "length": 5
+  },
+  {
+    "offset": "0x308A",
+    "value": "- S4",
+    "length": 4
+  },
+  {
+    "offset": "0x308F",
+    "value": "B4un",
+    "length": 4
+  },
+  {
+    "offset": "0x30DF",
+    "value": "- S4",
+    "length": 4
+  },
+  {
+    "offset": "0x30E4",
+    "value": "B4un",
+    "length": 4
+  },
+  {
+    "offset": "0x310B",
+    "value": "SZ/u[C",
+    "length": 6
+  },
+  {
+    "offset": "0x3119",
+    "value": "SZ/u[C",
+    "length": 6
+  },
+  {
+    "offset": "0x312D",
+    "value": "\"03_",
+    "length": 4
+  },
+  {
+    "offset": "0x3141",
+    "value": "\"0B\"u",
+    "length": 5
+  },
+  {
+    "offset": "0x3149",
+    "value": "- S4",
+    "length": 4
+  },
+  {
+    "offset": "0x314E",
+    "value": "B4un",
+    "length": 4
+  },
+  {
+    "offset": "0x3199",
+    "value": "- S4",
+    "length": 4
+  },
+  {
+    "offset": "0x319E",
+    "value": "B4un",
+    "length": 4
+  },
+  {
+    "offset": "0x31C2",
+    "value": "SZ/u[D",
+    "length": 6
+  },
+  {
+    "offset": "0x3250",
+    "value": "A\"C1",
+    "length": 4
+  },
+  {
+    "offset": "0x327B",
+    "value": "uZ/u[Ct",
+    "length": 7
+  },
+  {
+    "offset": "0x3291",
+    "value": "uZ/u[",
+    "length": 5
+  },
+  {
+    "offset": "0x32A4",
+    "value": "uZ/u[Et",
+    "length": 7
+  },
+  {
+    "offset": "0x3334",
+    "value": "3T `",
+    "length": 4
+  },
+  {
+    "offset": "0x33C4",
+    "value": "4 u2",
+    "length": 4
+  },
+  {
+    "offset": "0x33E4",
+    "value": "4 0T",
+    "length": 4
+  },
+  {
+    "offset": "0x33ED",
+    "value": "\"u2@",
+    "length": 4
+  },
+  {
+    "offset": "0x3402",
+    "value": "uZ/u[Ct",
+    "length": 7
+  },
+  {
+    "offset": "0x340C",
+    "value": "|\"uX",
+    "length": 4
+  },
+  {
+    "offset": "0x3414",
+    "value": "uZ/u[Dt",
+    "length": 7
+  },
+  {
+    "offset": "0x341E",
+    "value": "|\"uX",
+    "length": 4
+  },
+  {
+    "offset": "0x3426",
+    "value": "uZ/u[Et",
+    "length": 7
+  },
+  {
+    "offset": "0x3469",
+    "value": "7yu ",
+    "length": 4
+  },
+  {
+    "offset": "0x34D2",
+    "value": "<Muj",
+    "length": 4
+  },
+  {
+    "offset": "0x35BB",
+    "value": ")du3",
+    "length": 4
+  },
+  {
+    "offset": "0x35FE",
+    "value": ":Au ",
+    "length": 4
+  },
+  {
+    "offset": "0x373C",
+    "value": "O(0X",
+    "length": 4
+  },
+  {
+    "offset": "0x37E2",
+    "value": "x,y7",
+    "length": 4
+  },
+  {
+    "offset": "0x3B0A",
+    "value": ";S\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x3F7A",
+    "value": "\"t@E",
+    "length": 4
+  },
+  {
+    "offset": "0x3FAB",
+    "value": "\"0123456789ABCDEF                                                                                ",
+    "length": 97
+  },
+  {
+    "offset": "0x4015",
+    "value": "\"     ",
+    "length": 6
+  },
+  {
+    "offset": "0x401C",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4021",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4082",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4087",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x40C0",
+    "value": "         ",
+    "length": 9
+  },
+  {
+    "offset": "0x40CA",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x40CF",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x40D4",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x40D9",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4143",
+    "value": " _  ",
+    "length": 4
+  },
+  {
+    "offset": "0x4148",
+    "value": " _   ",
+    "length": 5
+  },
+  {
+    "offset": "0x414E",
+    "value": "_   ",
+    "length": 4
+  },
+  {
+    "offset": "0x4153",
+    "value": "_    ",
+    "length": 5
+  },
+  {
+    "offset": "0x4159",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x415E",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4163",
+    "value": "    _",
+    "length": 5
+  },
+  {
+    "offset": "0x4169",
+    "value": "   _",
+    "length": 4
+  },
+  {
+    "offset": "0x416E",
+    "value": "   _ ",
+    "length": 5
+  },
+  {
+    "offset": "0x4174",
+    "value": "  _ ",
+    "length": 4
+  },
+  {
+    "offset": "0x4179",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x417F",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4184",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4189",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x418E",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x4194",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4199",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x419E",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x41A3",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x41A9",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x41AE",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x41B3",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x41B8",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x41BD",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x41C3",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x41C8",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x41CD",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x41D2",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x41D8",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x41DD",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x41E2",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x41E7",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4223",
+    "value": "      ",
+    "length": 6
+  },
+  {
+    "offset": "0x424A",
+    "value": "       ",
+    "length": 7
+  },
+  {
+    "offset": "0x4272",
+    "value": "       ",
+    "length": 7
+  },
+  {
+    "offset": "0x429F",
+    "value": "   _  ",
+    "length": 6
+  },
+  {
+    "offset": "0x42A6",
+    "value": " _  ",
+    "length": 4
+  },
+  {
+    "offset": "0x42AB",
+    "value": " _   ",
+    "length": 5
+  },
+  {
+    "offset": "0x42B1",
+    "value": "_   ",
+    "length": 4
+  },
+  {
+    "offset": "0x42B6",
+    "value": "_    ",
+    "length": 5
+  },
+  {
+    "offset": "0x42BC",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x42C1",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x42C6",
+    "value": "    _",
+    "length": 5
+  },
+  {
+    "offset": "0x42CC",
+    "value": "   _",
+    "length": 4
+  },
+  {
+    "offset": "0x42D1",
+    "value": "   _ ",
+    "length": 5
+  },
+  {
+    "offset": "0x42D7",
+    "value": "  _ ",
+    "length": 4
+  },
+  {
+    "offset": "0x42DC",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x42F3",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x42F8",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x42FD",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4302",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4318",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x431E",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4323",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4354",
+    "value": "       ",
+    "length": 7
+  },
+  {
+    "offset": "0x435C",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4377",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x437D",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4382",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4387",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x438C",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4391",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x43F9",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x43FF",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4404",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4409",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x440E",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4413",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x4419",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x441E",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4423",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4428",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x442D",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x4433",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4438",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x443D",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4442",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4447",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x444D",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4452",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4457",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x445C",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4461",
+    "value": "     ",
+    "length": 5
+  },
+  {
+    "offset": "0x4467",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x446C",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4471",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x4476",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x447B",
+    "value": "  _  ",
+    "length": 5
+  },
+  {
+    "offset": "0x4481",
+    "value": " _  ",
+    "length": 4
+  },
+  {
+    "offset": "0x4486",
+    "value": " _   ",
+    "length": 5
+  },
+  {
+    "offset": "0x448C",
+    "value": "_   ",
+    "length": 4
+  },
+  {
+    "offset": "0x4491",
+    "value": "_    ",
+    "length": 5
+  },
+  {
+    "offset": "0x4497",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x449C",
+    "value": "    ",
+    "length": 4
+  },
+  {
+    "offset": "0x44A1",
+    "value": "    _",
+    "length": 5
+  },
+  {
+    "offset": "0x44A7",
+    "value": "   _",
+    "length": 4
+  },
+  {
+    "offset": "0x44AC",
+    "value": "   _ ",
+    "length": 5
+  },
+  {
+    "offset": "0x44B2",
+    "value": "  _ ",
+    "length": 4
+  },
+  {
+    "offset": "0x44B7",
+    "value": "     Performing Customer Self Test                                              ",
+    "length": 80
+  },
+  {
+    "offset": "0x4508",
+    "value": "Rotate Pots & Encoder. Push all switchesPress encoder.      SHIFT & UNDO to Exit",
+    "length": 80
+  },
+  {
+    "offset": "0x4559",
+    "value": "     Move faders from 000 to 255        Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x45AA",
+    "value": "                                        Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x45FB",
+    "value": "Self Test Done. Remove MIDI Cable Loop  Press SHIFT & UNDO when ready.          ",
+    "length": 80
+  },
+  {
+    "offset": "0x464C",
+    "value": "       Updating System Parameters                                               ",
+    "length": 80
+  },
+  {
+    "offset": "0x469D",
+    "value": "     Carl's Special Functions Added              Wowie Zowie Batman !!!!!       ",
+    "length": 80
+  },
+  {
+    "offset": "0x46EE",
+    "value": "--------- Encoder is Pushed ------------                                        ",
+    "length": 80
+  },
+  {
+    "offset": "0x473F",
+    "value": "Motor Mix Final Test         (Ver 2.02 )Rotate all Pots and Touch all Switches  ",
+    "length": 80
+  },
+  {
+    "offset": "0x4790",
+    "value": "POWER LCD  LED SWIT SYST ROTA FAD  SERVO                             (Ver 2.02 )",
+    "length": 80
+  },
+  {
+    "offset": "0x47E1",
+    "value": "BRAIN     SERVO     SW&POTS   REAR      Motor Mix board level tests. (Ver 2.02 )",
+    "length": 80
+  },
+  {
+    "offset": "0x4832",
+    "value": "TESTING COARSE DACS.                    Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x4883",
+    "value": "              Motor Mix                          FACTORY TEST MODE   (Ver 2.02 )",
+    "length": 80
+  },
+  {
+    "offset": "0x48D4",
+    "value": "CHECK TESTPOINT(-17V)  FROM -16V TO -19VPress SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x4925",
+    "value": "CHECK TESTPOINT(-12V)  FROM -11V TO -13VPress SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x4976",
+    "value": "TRIM TP2 TO +5.000V (+ OR - .003V)      Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x49C7",
+    "value": "TRIM TP1 TO -5.000V (+ OR - .003V)      Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x4A18",
+    "value": "CHECK POWER LED ON DB9 JUMPER JACK      Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x4A69",
+    "value": "ADJ TP1 (FADER PCB) TO 64 MICROSECONDS  U15 PIN 1.Press SHIFT & UNDO to Exit    ",
+    "length": 80
+  },
+  {
+    "offset": "0x4ABA",
+    "value": "0----1----2----3----4----5----6----7----BACKLITE OFF. Press SHIFT & UNDO to Exit",
+    "length": 80
+  },
+  {
+    "offset": "0x4B0B",
+    "value": "0----1----2----3----4----5----6----7----BACKLITE  ON. Press SHIFT & UNDO to Exit",
+    "length": 80
+  },
+  {
+    "offset": "0x4B5C",
+    "value": "TESTING: L.C.D. DISPLAY                 Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x4BAD",
+    "value": "ROTATE CONTRAST POT AND CHECK CONTRAST  Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x4BFE",
+    "value": "            Self Test Mode                                                      ",
+    "length": 80
+  },
+  {
+    "offset": "0x4C4F",
+    "value": "       M     o     t     o     r                                                ",
+    "length": 80
+  },
+  {
+    "offset": "0x4CA0",
+    "value": "         M    o    t    o    r                                                  ",
+    "length": 80
+  },
+  {
+    "offset": "0x4CF1",
+    "value": "           M   o   t   o   r                                                    ",
+    "length": 80
+  },
+  {
+    "offset": "0x4D42",
+    "value": "             M  o  t  o  r                                                      ",
+    "length": 80
+  },
+  {
+    "offset": "0x4D93",
+    "value": "               M o t o r                                                        ",
+    "length": 80
+  },
+  {
+    "offset": "0x4DE4",
+    "value": "               M o t o r                                 M i x                  ",
+    "length": 80
+  },
+  {
+    "offset": "0x4E35",
+    "value": "               M o t o r                                 M i x (tm)             ",
+    "length": 80
+  },
+  {
+    "offset": "0x4E86",
+    "value": " --------- Motor Mix (tm) -------------     by CM Labs       ROM Version 2.02   ",
+    "length": 80
+  },
+  {
+    "offset": "0x4ED7",
+    "value": " --------- Motor Mix (tm) ------------- Inspiration at your F I N G E R T I P S ",
+    "length": 80
+  },
+  {
+    "offset": "0x4F28",
+    "value": " Motor Mix (tm) is ready for a session.                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0x4F79",
+    "value": "        Motor Mix (tm) is ready.           Open a Pro Tools session to begin.   ",
+    "length": 80
+  },
+  {
+    "offset": "0x4FCA",
+    "value": " ----------- Motor Mix (tm) -----------           Self Demonstration            ",
+    "length": 80
+  },
+  {
+    "offset": "0x501B",
+    "value": " --- Press SHIFT for Motor Mix (tm) ---           Self Demonstration            ",
+    "length": 80
+  },
+  {
+    "offset": "0x506C",
+    "value": "          Motor Mix has lost                   communications with host.        ",
+    "length": 80
+  },
+  {
+    "offset": "0x50BD",
+    "value": "          Motor Mix has lost                 communications with Pro Tools.     ",
+    "length": 80
+  },
+  {
+    "offset": "0x510E",
+    "value": " ------------ NEW UNIT ----------------  ------ Performing Initialization ------                                        ",
+    "length": 120
+  },
+  {
+    "offset": "0x5187",
+    "value": "   FACTORY BURN IN TEST (1 HOUR TEST)    ALL LEDS SHOULD BE ON AND FADERS MOVE  ",
+    "length": 80
+  },
+  {
+    "offset": "0x51D8",
+    "value": "WARMING UP. PREPARING TO CALIBRATE STALL                                        ",
+    "length": 80
+  },
+  {
+    "offset": "0x5229",
+    "value": "******* STALL CALIBRATE COMPLETED ******      PREPARING TO LINEARIZE FADERS     ",
+    "length": 80
+  },
+  {
+    "offset": "0x527A",
+    "value": "HOUR BURN IN. Press SHIFT & UNDO to ExitMinutes Remaining: 060 DO NOT TOUCH !!! ",
+    "length": 80
+  },
+  {
+    "offset": "0x52CB",
+    "value": "FACTORY BURN IN TEST COMPLETE. NO ERRORSPress SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x531C",
+    "value": "FACTORY BURN IN TEST ABORTED            Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x536D",
+    "value": "                                                                                ",
+    "length": 80
+  },
+  {
+    "offset": "0x53BE",
+    "value": "TESTING ROM                             Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x540F",
+    "value": "BAD ROM CHECKSUM                                                                ",
+    "length": 80
+  },
+  {
+    "offset": "0x5460",
+    "value": "TESTING 32K X 8 SRAM      SRAM IS OK    Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x54B1",
+    "value": "Bad SRAM at Address                     Data Should Be      Data is             ",
+    "length": 80
+  },
+  {
+    "offset": "0x5502",
+    "value": "********* FIFO OUTPUT PROBLEM **********                                        ",
+    "length": 80
+  },
+  {
+    "offset": "0x5553",
+    "value": "ERROR IN STALL THRESHOLDS. Press SHIFT  to CALIBRATE. Press ESC to EXIT.        ",
+    "length": 80
+  },
+  {
+    "offset": "0x55A4",
+    "value": "TESTING EEPROM 1. TEST WILL TIMEOUT OR  Press SHIFT & UNDO to Exit. EEPROM IS OK",
+    "length": 80
+  },
+  {
+    "offset": "0x55F5",
+    "value": "TESTING EEPROM 2. TEST WILL TIMEOUT OR  Press SHIFT & UNDO to Exit. EEPROM IS OK",
+    "length": 80
+  },
+  {
+    "offset": "0x5646",
+    "value": "TESTING EEPROM 3. TEST WILL TIMEOUT OR  Press SHIFT & UNDO to Exit. EEPROM IS OK",
+    "length": 80
+  },
+  {
+    "offset": "0x5697",
+    "value": "Bad EEPROM                                                                      ",
+    "length": 80
+  },
+  {
+    "offset": "0x56E8",
+    "value": "Bad EEPROM 1                                                                    ",
+    "length": 80
+  },
+  {
+    "offset": "0x5739",
+    "value": "Bad EEPROM 2                                                                    ",
+    "length": 80
+  },
+  {
+    "offset": "0x578A",
+    "value": "Bad EEPROM 3                                                                    ",
+    "length": 80
+  },
+  {
+    "offset": "0x57DB",
+    "value": "TESTING MIDI PORT          PORT IS OK   Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x582C",
+    "value": "BAD MIDI PORT                                                                   ",
+    "length": 80
+  },
+  {
+    "offset": "0x587D",
+    "value": "TESTING ACCESSORY PORT     PORT IS OK   Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x58CE",
+    "value": "BAD ACCESSORY PORT                                                              ",
+    "length": 80
+  },
+  {
+    "offset": "0x591F",
+    "value": "TESTING ALL PANEL LED's                 Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5970",
+    "value": "TESTING LED ROWS's                      Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x59C1",
+    "value": "TESTING RED PANEL LED's                 Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5A12",
+    "value": "TESTING YELLOW PANEL LED's              Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5A63",
+    "value": "TESTING GREEN PANEL LED's               Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5AB4",
+    "value": "LITE GREY SWITCH CAPS. OTHERS ARE BLACK Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5B05",
+    "value": "TESTING: LED's, Master Pot is Speed     Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5B56",
+    "value": "TEST: Switches, Press AND Wiggle to testPress SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5BA7",
+    "value": "TEST: Encoder. Turn SLOWLY both ways andPress. Press SHIFT & UNDO to Exit       ",
+    "length": 80
+  },
+  {
+    "offset": "0x5BF8",
+    "value": "TESTING ROTARIES. RANGE IS 000 TO 242+  Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5C49",
+    "value": "TESTING FADERS. MOVE FADERS TO TOP USE  TP3 TO ADJ. Press SHIFT & UNDO to Exit  ",
+    "length": 80
+  },
+  {
+    "offset": "0x5C9A",
+    "value": "                                          TRIM TO STEADY 255. DO NOT OVERTRIM   ",
+    "length": 80
+  },
+  {
+    "offset": "0x5CEB",
+    "value": "TESTING FADERS. MOVE FADERS TO BOTTOM   THEY SHOULD READ 000                    ",
+    "length": 80
+  },
+  {
+    "offset": "0x5D3C",
+    "value": "                                        Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5D8D",
+    "value": "TESTING FINE DACS. EXAMINE MOTOR SHAFTS Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5DDE",
+    "value": "BURNING IN FADERS. TEST WILL RUN 3 MIN  Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5E2F",
+    "value": "TESTING SERVO MOTORS                    Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5E80",
+    "value": "                                        ALL at 000. Press SHIFT & UNDO to Exit  ",
+    "length": 80
+  },
+  {
+    "offset": "0x5ED1",
+    "value": "                                        ALL at 255. Press SHIFT & UNDO to Exit  ",
+    "length": 80
+  },
+  {
+    "offset": "0x5F22",
+    "value": "                                        Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5F73",
+    "value": "TESTING MOTOR ON-OFF SWITCH. FADER   ON Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x5FC4",
+    "value": "CALIBRATING STALLS. DO NOT TOUCH FADERS Wait 2 Minutes                          ",
+    "length": 80
+  },
+  {
+    "offset": "0x6015",
+    "value": "CALIBRATING STALLS. THIS OPERATION WILL BE PERFORMED THIS TIME ONLY             ",
+    "length": 80
+  },
+  {
+    "offset": "0x6066",
+    "value": "CALIBRATING STALLS. DO NOT TOUCH FADERS Wait 5 Minutes                          ",
+    "length": 80
+  },
+  {
+    "offset": "0x60B7",
+    "value": "    CALIBRATE FADER LINEARITY TABLE        Press SHIFT to begin, ESC to exit.   ",
+    "length": 80
+  },
+  {
+    "offset": "0x6108",
+    "value": "                                        Calibrating Linearity. DO NOT TOUCH !!! ",
+    "length": 80
+  },
+  {
+    "offset": "0x6159",
+    "value": "  FADER LINEARITY CALIBRATION COMPLETE                                          ",
+    "length": 80
+  },
+  {
+    "offset": "0x61AA",
+    "value": "     LINEARITY CALIBRATION FAILED                                               ",
+    "length": 80
+  },
+  {
+    "offset": "0x61FB",
+    "value": "    CHECKING FADER LINEARITY TABLE                 WAIT 60 SECONDS              ",
+    "length": 80
+  },
+  {
+    "offset": "0x624C",
+    "value": "                                          Checking Linearity. DO NOT TOUCH !!!  ",
+    "length": 80
+  },
+  {
+    "offset": "0x629D",
+    "value": "      RE-RUN LINEARITY CALIBRATION             WAIT 2 MINUTES FOR RESTART       ",
+    "length": 80
+  },
+  {
+    "offset": "0x62EE",
+    "value": "  ERROR IN LINEARITY. SHIFT to continue.         Press ESC to exit.             ",
+    "length": 80
+  },
+  {
+    "offset": "0x633F",
+    "value": "TEST TOUCH CALIBRATION                  GRAB AND RELEASE EACH FADER KNOB        ",
+    "length": 80
+  },
+  {
+    "offset": "0x6390",
+    "value": "--------- CALIBRATION ABORTED ----------Press SHIFT & UNDO to retry calibration ",
+    "length": 80
+  },
+  {
+    "offset": "0x63E1",
+    "value": "FADER CALIBRATE COMPLETE.               No Errors                               ",
+    "length": 80
+  },
+  {
+    "offset": "0x6432",
+    "value": "Press SHIFT & UNDO to ABORT STALL calib                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0x6483",
+    "value": "FADER CALIBRATE FAILED.                 Fader Motion out of spec.               ",
+    "length": 80
+  },
+  {
+    "offset": "0x64D4",
+    "value": "TEST Complete                           Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x6525",
+    "value": "TESTING: Full Power Condition           Press SHIFT & UNDO to Exit              ",
+    "length": 80
+  },
+  {
+    "offset": "0x6576",
+    "value": "********* Configure Motor Mix **********Touch     Stall      Motors    EXIT     ",
+    "length": 80
+  },
+  {
+    "offset": "0x65C7",
+    "value": "                                        *********  Stall Thresholds  ***********",
+    "length": 80
+  },
+  {
+    "offset": "0x6618",
+    "value": "Threshold TouchReleaseTime     EXIT                                             ",
+    "length": 80
+  },
+  {
+    "offset": "0x6669",
+    "value": "Window    StallWai  Threshold  EXIT                                             ",
+    "length": 80
+  },
+  {
+    "offset": "0x66BA",
+    "value": "          FilterClk RunTime    EXIT                                             ",
+    "length": 80
+  },
+  {
+    "offset": "0x670B",
+    "value": "SPECIAL CHARACTER SET;                                                          ",
+    "length": 80
+  },
+  {
+    "offset": "0x675C",
+    "value": "0000011111222223333344444555556666677777                                        ",
+    "length": 80
+  },
+  {
+    "offset": "0x67AD",
+    "value": "--- Transport ---  Time Code   :  :  :   REW  FFW PAUS STOP PLAY REC       EXIT ",
+    "length": 80
+  },
+  {
+    "offset": "0x67FE",
+    "value": "---- Locate -----  Time Code   :  :  :  Loc1 Loc2 Loc3 Loc4 Loc5 Loc6 Loc7 EXIT ",
+    "length": 80
+  },
+  {
+    "offset": "0x684F",
+    "value": "Pro Tools Mode -- OFF --                Standard  Mode -- ON --               ",
+    "length": 78
+  },
+  {
+    "offset": "0x689E",
+    "value": "Pro Tools Mode -- ON --                                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0x68EF",
+    "value": "Fader Mute Pan Send PlgI SndMute        ",
+    "length": 40
+  },
+  {
+    "offset": "0x6918",
+    "value": "Read Tch  LatchWrite                    ",
+    "length": 40
+  },
+  {
+    "offset": "0x6941",
+    "value": "                                        ",
+    "length": 40
+  },
+  {
+    "offset": "0x696A",
+    "value": "                                        ",
+    "length": 40
+  },
+  {
+    "offset": "0x6993",
+    "value": "                                        ",
+    "length": 40
+  },
+  {
+    "offset": "0x69BC",
+    "value": " MIX EDIT TRAN  MEM STAT ALT            ",
+    "length": 40
+  },
+  {
+    "offset": "0x6DA6",
+    "value": "|yvspmjgd`]ZWTQOLIFC@>;8631.,*'%#!",
+    "length": 34
+  },
+  {
+    "offset": "0x6E03",
+    "value": "!#%'),.1368;>@CFILNQTWZ]`cfjmpsvy| --------- AUTOMATION ENABLES --------- Fadr Mute Pan  Send PlugIn    SendMute  ",
+    "length": 114
+  },
+  {
+    "offset": "0x6E76",
+    "value": " -------- SET AUTOMATION MODE --------- Read Tch Latch Write Trim Off           ",
+    "length": 80
+  },
+  {
+    "offset": "0x6EC7",
+    "value": " --------- AUTOMATION STATUS ----------                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0x6F18",
+    "value": " ----------- WINDOW SELECT ------------ Mix  Edit Tran PlgI Stat Mem-Loc        ",
+    "length": 80
+  },
+  {
+    "offset": "0x6F69",
+    "value": " ------------- EDIT MODES ------------- Capt Sepr Cut  Copy Paste Delete        ",
+    "length": 80
+  },
+  {
+    "offset": "0x6FBA",
+    "value": "                                        REW  FFWD STOP PLAY  REC     ",
+    "length": 69
+  },
+  {
+    "offset": "0x7000",
+    "value": "                                        <RTZ END> LOOP PNCH LOCAT    ",
+    "length": 69
+  },
+  {
+    "offset": "0x7046",
+    "value": "                                        LOCATE                       ",
+    "length": 69
+  },
+  {
+    "offset": "0x708C",
+    "value": "                                        AUDI PRE   IN  OUT  POST     ",
+    "length": 69
+  },
+  {
+    "offset": "0x70D2",
+    "value": "                                        INPUT                                   ",
+    "length": 80
+  },
+  {
+    "offset": "0x7123",
+    "value": " ---------- STATUS - GROUP ------------ Auto Group Mon Create    Phase Suspend  ",
+    "length": 80
+  },
+  {
+    "offset": "0x7174",
+    "value": " -------- AUTOMATION STATUS -----------                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0x71C5",
+    "value": " ----------- GROUP STATUS -------------                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0x7216",
+    "value": " ---------- MONITOR STATUS ------------                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0x7267",
+    "value": "Off  ",
+    "length": 5
+  },
+  {
+    "offset": "0x726D",
+    "value": "Read ",
+    "length": 5
+  },
+  {
+    "offset": "0x7273",
+    "value": "Tch  ",
+    "length": 5
+  },
+  {
+    "offset": "0x7279",
+    "value": "Ltch ",
+    "length": 5
+  },
+  {
+    "offset": "0x727F",
+    "value": "Wrt  ",
+    "length": 5
+  },
+  {
+    "offset": "0x7285",
+    "value": "TRd  ",
+    "length": 5
+  },
+  {
+    "offset": "0x728B",
+    "value": "TTch ",
+    "length": 5
+  },
+  {
+    "offset": "0x7291",
+    "value": "TLch ",
+    "length": 5
+  },
+  {
+    "offset": "0x7297",
+    "value": "TWrt ",
+    "length": 5
+  },
+  {
+    "offset": "0x7376",
+    "value": "j\"\"x",
+    "length": 4
+  },
+  {
+    "offset": "0x74CF",
+    "value": "wr\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x7549",
+    "value": "ufP_",
+    "length": 4
+  },
+  {
+    "offset": "0x759F",
+    "value": "t`\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x7623",
+    "value": "t`\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x7632",
+    "value": "ueDuf",
+    "length": 5
+  },
+  {
+    "offset": "0x765E",
+    "value": "t`\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x769A",
+    "value": "wi@*",
+    "length": 4
+  },
+  {
+    "offset": "0x76E7",
+    "value": "wi@*",
+    "length": 4
+  },
+  {
+    "offset": "0x7734",
+    "value": "wi@*",
+    "length": 4
+  },
+  {
+    "offset": "0x7844",
+    "value": "x-uj",
+    "length": 4
+  },
+  {
+    "offset": "0x790F",
+    "value": "yKu+",
+    "length": 4
+  },
+  {
+    "offset": "0x79A1",
+    "value": "zl\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x7C6C",
+    "value": "|w0&",
+    "length": 4
+  },
+  {
+    "offset": "0x7EE1",
+    "value": "9n\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x7F18",
+    "value": "<MuN",
+    "length": 4
+  },
+  {
+    "offset": "0x8105",
+    "value": "u1Tu",
+    "length": 4
+  },
+  {
+    "offset": "0x8131",
+    "value": "@%u,",
+    "length": 4
+  },
+  {
+    "offset": "0x813F",
+    "value": "u2Uu3",
+    "length": 5
+  },
+  {
+    "offset": "0x81D1",
+    "value": "9n\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x8282",
+    "value": "x,y8z",
+    "length": 5
+  },
+  {
+    "offset": "0x8541",
+    "value": ": @(u",
+    "length": 5
+  },
+  {
+    "offset": "0x8552",
+    "value": "9nuJ",
+    "length": 4
+  },
+  {
+    "offset": "0x8586",
+    "value": ": @(u",
+    "length": 5
+  },
+  {
+    "offset": "0x858E",
+    "value": "9nuJ",
+    "length": 4
+  },
+  {
+    "offset": "0x88AF",
+    "value": "x3@F",
+    "length": 4
+  },
+  {
+    "offset": "0x88BD",
+    "value": "xFuG",
+    "length": 4
+  },
+  {
+    "offset": "0x8A12",
+    "value": "\"\" X",
+    "length": 4
+  },
+  {
+    "offset": "0x8A6C",
+    "value": "ZT@p",
+    "length": 4
+  },
+  {
+    "offset": "0x8AE6",
+    "value": "ZT@p",
+    "length": 4
+  },
+  {
+    "offset": "0x8C0B",
+    "value": "ZT@p",
+    "length": 4
+  },
+  {
+    "offset": "0x8C3B",
+    "value": "ZT@p",
+    "length": 4
+  },
+  {
+    "offset": "0x8CE4",
+    "value": "I 3CSZ",
+    "length": 6
+  },
+  {
+    "offset": "0x8CF1",
+    "value": "I 36SZ",
+    "length": 6
+  },
+  {
+    "offset": "0x8D07",
+    "value": "H03 SZ",
+    "length": 6
+  },
+  {
+    "offset": "0x8DB8",
+    "value": "ZT@p}",
+    "length": 5
+  },
+  {
+    "offset": "0x8EC5",
+    "value": ",\"\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x8ECC",
+    "value": "- E\\u",
+    "length": 5
+  },
+  {
+    "offset": "0x8EDA",
+    "value": "4\"\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x8EE1",
+    "value": "- U\\u",
+    "length": 5
+  },
+  {
+    "offset": "0x8EF3",
+    "value": "ZT@pP",
+    "length": 5
+  },
+  {
+    "offset": "0x8FAA",
+    "value": "ZT@pc",
+    "length": 5
+  },
+  {
+    "offset": "0x9111",
+    "value": "- D ",
+    "length": 4
+  },
+  {
+    "offset": "0x9199",
+    "value": ",\"\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x91A0",
+    "value": "- E\\u",
+    "length": 5
+  },
+  {
+    "offset": "0x91AE",
+    "value": "4\"\"u",
+    "length": 4
+  },
+  {
+    "offset": "0x91B5",
+    "value": "- U\\u",
+    "length": 5
+  },
+  {
+    "offset": "0x91C7",
+    "value": "ZT@po",
+    "length": 5
+  },
+  {
+    "offset": "0x92A0",
+    "value": "- D@",
+    "length": 4
+  },
+  {
+    "offset": "0x92BC",
+    "value": "ZT@p",
+    "length": 4
+  },
+  {
+    "offset": "0x92DC",
+    "value": "ZT@pj",
+    "length": 5
+  },
+  {
+    "offset": "0x9363",
+    "value": "\"C4 ",
+    "length": 4
+  },
+  {
+    "offset": "0x9396",
+    "value": "- D ",
+    "length": 4
+  },
+  {
+    "offset": "0x93CD",
+    "value": "u6su5wu",
+    "length": 7
+  },
+  {
+    "offset": "0x93DE",
+    "value": "\"u60u57u,",
+    "length": 9
+  },
+  {
+    "offset": "0x947F",
+    "value": "\"\" TC",
+    "length": 5
+  },
+  {
+    "offset": "0x94C0",
+    "value": "u6su5",
+    "length": 5
+  },
+  {
+    "offset": "0x94CA",
+    "value": "u6su5P\"",
+    "length": 7
+  },
+  {
+    "offset": "0x94D7",
+    "value": "u6mu5w\"",
+    "length": 7
+  },
+  {
+    "offset": "0x94E4",
+    "value": "u6mu5|\"",
+    "length": 7
+  },
+  {
+    "offset": "0x94F1",
+    "value": "u6mu59\"",
+    "length": 7
+  },
+  {
+    "offset": "0x94FE",
+    "value": "u6mu5^\"",
+    "length": 7
+  },
+  {
+    "offset": "0x950B",
+    "value": "u6mu5y\"",
+    "length": 7
+  },
+  {
+    "offset": "0x9518",
+    "value": "u60u5T\"",
+    "length": 7
+  },
+  {
+    "offset": "0x9525",
+    "value": "u6?u5",
+    "length": 5
+  },
+  {
+    "offset": "0x958E",
+    "value": "WU\\`",
+    "length": 4
+  },
+  {
+    "offset": "0x9709",
+    "value": "ZT0SZ",
+    "length": 5
+  },
+  {
+    "offset": "0x9812",
+    "value": "@:u\\",
+    "length": 4
+  },
+  {
+    "offset": "0x991C",
+    "value": "\"u_@",
+    "length": 4
+  },
+  {
+    "offset": "0x9B9F",
+    "value": "CT\"\"",
+    "length": 4
+  },
+  {
+    "offset": "0x9C98",
+    "value": "[Ofm}",
+    "length": 5
+  },
+  {
+    "offset": "0x9CA7",
+    "value": "w|9^yq=v",
+    "length": 8
+  },
+  {
+    "offset": "0x9CB1",
+    "value": "p8UT?sgPmx",
+    "length": 10
+  },
+  {
+    "offset": "0x9D69",
+    "value": "\"u_@",
+    "length": 4
+  },
+  {
+    "offset": "0x9E35",
+    "value": "BY\" ",
+    "length": 4
+  },
+  {
+    "offset": "0x9E83",
+    "value": "@:u\\",
+    "length": 4
+  },
+  {
+    "offset": "0x9EC9",
+    "value": "Pro Tools has a dialog",
+    "length": 22
+  },
+  {
+    "offset": "0x9FC3",
+    "value": "<M\"\"",
+    "length": 4
+  },
+  {
+    "offset": "0xA0BC",
+    "value": "\\5\"\"",
+    "length": 4
+  },
+  {
+    "offset": "0xA129",
+    "value": "ktP$",
+    "length": 4
+  },
+  {
+    "offset": "0xA139",
+    "value": "]T0`7",
+    "length": 5
+  },
+  {
+    "offset": "0xA227",
+    "value": "+\"uJ",
+    "length": 4
+  },
+  {
+    "offset": "0xA23C",
+    "value": "9nuJ",
+    "length": 4
+  },
+  {
+    "offset": "0xA24B",
+    "value": "9nuJ",
+    "length": 4
+  },
+  {
+    "offset": "0xA25B",
+    "value": "<MuJ",
+    "length": 4
+  },
+  {
+    "offset": "0xA3E4",
+    "value": "F\"uI",
+    "length": 4
+  },
+  {
+    "offset": "0xA3FB",
+    "value": "<MuJ",
+    "length": 4
+  },
+  {
+    "offset": "0xA628",
+    "value": "<M0Q",
+    "length": 4
+  },
+  {
+    "offset": "0xA87E",
+    "value": "_\"u[",
+    "length": 4
+  },
+  {
+    "offset": "0xA89E",
+    "value": "R0R/R.R-R,\"\"0",
+    "length": 13
+  },
+  {
+    "offset": "0xAB92",
+    "value": "<Mup",
+    "length": 4
+  },
+  {
+    "offset": "0xACC1",
+    "value": "<MuJ",
+    "length": 4
+  },
+  {
+    "offset": "0xACEE",
+    "value": ": @%",
+    "length": 4
+  },
+  {
+    "offset": "0xAD31",
+    "value": "<MuJ",
+    "length": 4
+  },
+  {
+    "offset": "0xAD53",
+    "value": "u]2u",
+    "length": 4
+  },
+  {
+    "offset": "0xAE14",
+    "value": "<MuJ",
+    "length": 4
+  },
+  {
+    "offset": "0xB095",
+    "value": "ui(uj",
+    "length": 5
+  },
+  {
+    "offset": "0xB100",
+    "value": "<M\"uj",
+    "length": 5
+  },
+  {
+    "offset": "0xB174",
+    "value": "u\\20",
+    "length": 4
+  },
+  {
+    "offset": "0xB197",
+    "value": "u\\20",
+    "length": 4
+  },
+  {
+    "offset": "0xB1B0",
+    "value": "r\"u\\",
+    "length": 4
+  },
+  {
+    "offset": "0xB4B1",
+    "value": "u6su5wu`",
+    "length": 8
+  },
+  {
+    "offset": "0xB4C9",
+    "value": "u6wu5",
+    "length": 5
+  },
+  {
+    "offset": "0xB4E1",
+    "value": "u6|u5?u`",
+    "length": 8
+  },
+  {
+    "offset": "0xB4F9",
+    "value": "u6qu5Pu`",
+    "length": 8
+  },
+  {
+    "offset": "0xB511",
+    "value": "u6gu5",
+    "length": 5
+  },
+  {
+    "offset": "0xB6BE",
+    "value": "<Mu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB6C7",
+    "value": "9nu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB6D0",
+    "value": "9nu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB6D9",
+    "value": "9nu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB6E2",
+    "value": "9nu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB6EB",
+    "value": "9nu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB70C",
+    "value": "<Mu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB718",
+    "value": "9nu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB724",
+    "value": "9nu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB730",
+    "value": "9nu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB73C",
+    "value": "9nu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB748",
+    "value": "9nu1",
+    "length": 4
+  },
+  {
+    "offset": "0xB76F",
+    "value": "<Mu2",
+    "length": 4
+  },
+  {
+    "offset": "0xB77B",
+    "value": "9nu2",
+    "length": 4
+  },
+  {
+    "offset": "0xB787",
+    "value": "9nu2",
+    "length": 4
+  },
+  {
+    "offset": "0xB793",
+    "value": "9nu2",
+    "length": 4
+  },
+  {
+    "offset": "0xB79F",
+    "value": "9nu2",
+    "length": 4
+  },
+  {
+    "offset": "0xB7AB",
+    "value": "9nu2",
+    "length": 4
+  },
+  {
+    "offset": "0xB811",
+    "value": "9n\"u",
+    "length": 4
+  },
+  {
+    "offset": "0xB82A",
+    "value": "<MuN",
+    "length": 4
+  },
+  {
+    "offset": "0xB86D",
+    "value": "<MuN",
+    "length": 4
+  },
+  {
+    "offset": "0xB8AD",
+    "value": "u\"uJ",
+    "length": 4
+  },
+  {
+    "offset": "0xB8BF",
+    "value": "9nuJ",
+    "length": 4
+  },
+  {
+    "offset": "0xBCA7",
+    "value": "UWp=",
+    "length": 4
+  },
+  {
+    "offset": "0xBCE0",
+    "value": "^U]`",
+    "length": 4
+  },
+  {
+    "offset": "0xBD06",
+    "value": "^Bh\" ",
+    "length": 5
+  },
+  {
+    "offset": "0xBD16",
+    "value": "X\"uX",
+    "length": 4
+  },
+  {
+    "offset": "0xBD43",
+    "value": "UWp=",
+    "length": 4
+  },
+  {
+    "offset": "0xBD7C",
+    "value": "^U]`",
+    "length": 4
+  },
+  {
+    "offset": "0xBDA2",
+    "value": "^Bh\" ",
+    "length": 5
+  },
+  {
+    "offset": "0xBDB2",
+    "value": "X\"uX",
+    "length": 4
+  },
+  {
+    "offset": "0xBDB7",
+    "value": "\"- - - -  W A T C H  O U T  ! ! ! - - - -                                        ",
+    "length": 81
+  },
+  {
+    "offset": "0xBE09",
+    "value": "Motor Mix (tm) brings Instant Control toyour Mixer and Audio Production Software",
+    "length": 80
+  },
+  {
+    "offset": "0xBE5A",
+    "value": "  Ask your Dealer for more Information.     Thank you for your Attention.       ",
+    "length": 80
+  },
+  {
+    "offset": "0xBEAB",
+    "value": " ----------- Motor Mix (tm) -----------        Digital Mixer Worksurface        ",
+    "length": 80
+  },
+  {
+    "offset": "0xBEFC",
+    "value": "   Motor Mix (tm) is the Missing-Link   between the Virtual-Land of DAW software",
+    "length": 80
+  },
+  {
+    "offset": "0xBF4D",
+    "value": "  and Human Beings with F I N G E R S    who are tired of M O U S I N G around  ",
+    "length": 80
+  },
+  {
+    "offset": "0xBF9E",
+    "value": "      all over a Computer Screen.                                               ",
+    "length": 80
+  },
+  {
+    "offset": "0xBFEF",
+    "value": "Motor Mix has 8 high reliability 100mm  Motorized Faders which sense user input.",
+    "length": 80
+  },
+  {
+    "offset": "0xC040",
+    "value": " ------- Watch the Faders Move -------                                          ",
+    "length": 80
+  },
+  {
+    "offset": "0xC091",
+    "value": " Motor Mix(tm) has 56 backlit switches   to control your ...........            ",
+    "length": 80
+  },
+  {
+    "offset": "0xC0E2",
+    "value": "          MUTES and SOLOS                                                       ",
+    "length": 80
+  },
+  {
+    "offset": "0xC133",
+    "value": " RECORD READIES and AUTOMATION ENABLES                                          ",
+    "length": 80
+  },
+  {
+    "offset": "0xC184",
+    "value": " PLUG IN BYPASS AND PRE-POST ASSIGNMENT                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0xC1D5",
+    "value": " There are 8 SELECT switches which are  used in conjunction with the LCD to ... ",
+    "length": 80
+  },
+  {
+    "offset": "0xC226",
+    "value": " select individual Channels for control.                                        ",
+    "length": 80
+  },
+  {
+    "offset": "0xC277",
+    "value": "They are also used to toggle Channel    parameters ON and OFF.                  ",
+    "length": 80
+  },
+  {
+    "offset": "0xC2C8",
+    "value": " Motor Mix(tm) has 8 control switches   to the Left of the Faders for ......... ",
+    "length": 80
+  },
+  {
+    "offset": "0xC319",
+    "value": "  System Control, Plug Ins, Automation   enables and DISK operations.           ",
+    "length": 80
+  },
+  {
+    "offset": "0xC36A",
+    "value": " Motor Mix(tm) has 8 control switches   to the Right of the Faders to access... ",
+    "length": 80
+  },
+  {
+    "offset": "0xC3BB",
+    "value": " Transport controls, Locates, Input and  output assignments or ....             ",
+    "length": 80
+  },
+  {
+    "offset": "0xC40C",
+    "value": "    perform System setup activities.                                            ",
+    "length": 80
+  },
+  {
+    "offset": "0xC45D",
+    "value": "   Motor Mix  has 4 VIEW switches to     specify which Mixer channels to Access.",
+    "length": 80
+  },
+  {
+    "offset": "0xC4AE",
+    "value": " There is a \"Burn  Control\" section for  Recording Audio or Automation Moves.   ",
+    "length": 80
+  },
+  {
+    "offset": "0xC4FF",
+    "value": " Motor Mix(tm) has a  MULTI section for Plug In bypass and Send PRE-POST assign.",
+    "length": 80
+  },
+  {
+    "offset": "0xC550",
+    "value": "Motor Mix(tm) has a 40 by 2 backlit LCD                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0xC5A1",
+    "value": "to act as an \"Electronic Scribble Strip\"  to view your Channel Labels like .... ",
+    "length": 80
+  },
+  {
+    "offset": "0xC5F2",
+    "value": "Guit Vox  Kick Bass Ret1 Ret2 Snar HiHat                                        ",
+    "length": 80
+  },
+  {
+    "offset": "0xC643",
+    "value": "Vox1 Vox2 Tymp Clik Tom1 Tom2 Ret7 Ret8                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0xC694",
+    "value": "and your P A N pot settings ...........                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0xC6E5",
+    "value": "or A U X   S E N D  pot settings ......                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0xC736",
+    "value": "Filter C U T and B O O S T ............                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0xC787",
+    "value": "Filter F R E Q U E N C Y ..............                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0xC7D8",
+    "value": "or Filter W I D T H or Q ..............                                         ",
+    "length": 80
+  },
+  {
+    "offset": "0xC829",
+    "value": "  Motor Mix has Channel Meters to view         Input and Output levels          ",
+    "length": 80
+  },
+  {
+    "offset": "0xC87A",
+    "value": "   and Compression or gain reduction.                                           ",
+    "length": 80
+  },
+  {
+    "offset": "0xC8CB",
+    "value": "All the controls on Motor Mix (tm) send MIDI messages to your DAW and......     ",
+    "length": 80
+  },
+  {
+    "offset": "0xC91C",
+    "value": "Motor Mix (tm) recieves MIDI from your  Workstation Software to do things like..",
+    "length": 80
+  },
+  {
+    "offset": "0xC96D",
+    "value": "Move the Faders......                                                           ",
+    "length": 80
+  },
+  {
+    "offset": "0xC9BE",
+    "value": "Illuminate the switch indicators......                                          ",
+    "length": 80
+  },
+  {
+    "offset": "0xCA0F",
+    "value": "Control the L.C.D. display, and.......                                          ",
+    "length": 80
+  },
+  {
+    "offset": "0xCA60",
+    "value": "      display Rotary Pot Settings                                               ",
+    "length": 80
+  }
+]
