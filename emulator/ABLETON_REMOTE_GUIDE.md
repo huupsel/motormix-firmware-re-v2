@@ -36,18 +36,16 @@ mkdir -p ~/Music/Ableton/User\ Library/Remote\ Scripts
 mkdir "~/Music/Ableton/User Library/Remote Scripts/Motormix"
 ```
 
-### Step 4: Copy Remote Script
+### Step 4: Copy Compiled Script
 
-Copy `ableton_motormix_remote.py` to:
-```
-~/Music/Ableton/User Library/Remote Scripts/Motormix/__init__.py
-```
+Copy `__init__.pyc` to the Motormix folder:
 
-**On macOS terminal:**
 ```bash
-cp emulator/ableton_motormix_remote.py \
-   ~/Music/Ableton/User\ Library/Remote\ Scripts/Motormix/__init__.py
+cp emulator/__init__.pyc \
+   ~/Music/Ableton/User\ Library/Remote\ Scripts/Motormix/__init__.pyc
 ```
+
+(The .pyc is the compiled Python bytecode - this is how Ableton expects Remote Scripts)
 
 ### Step 5: Restart Ableton Live
 
@@ -139,14 +137,10 @@ MIDI Value  → Ableton Volume
 
 ### "Control Surface not appearing in dropdown"
 
-1. Check file is named `__init__.py` exactly
+1. Check file is named `__init__.pyc` exactly
 2. Folder is `Motormix` with capital M
 3. Location is correct: `~/Music/Ableton/User Library/Remote Scripts/Motormix/`
 4. Restart Ableton completely
-5. Check log for syntax errors:
-   ```bash
-   cat ~/Library/Logs/Ableton\ Live\ [version].log
-   ```
 
 ### "MIDI not connecting"
 
