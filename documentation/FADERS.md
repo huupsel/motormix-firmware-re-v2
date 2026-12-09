@@ -211,10 +211,90 @@ ADC Read: ✓      ✓      ✓      ✓      ✓      ✓      ✓      ✓
 
 ---
 
-## Motor Feedback (Planned)
+## Motor Feedback (DAW → Faders)
 
-> **Note:** Motor feedback documentation will be added in next update  
-> Topics: Motor control loop, DAC output, real-time sync, closed-loop control
+### Closed-Loop Control
+
+The Motormix supports **motorized fader feedback** - when the DAW sends CC values, the motors automatically move the physical faders to match:
+
+```
+DAW/Host Application
+        │
+        ▼
+   Send CC Message
+   B0 [00-07] [Value]
+   B0 [20-27] [Value]
+        │
+        ▼
+   Motormix Firmware
+   Receives CC, processes
+        │
+        ▼
+   Motor Driver (DAC output)
+        │
+        ▼
+   Motor Movement
+   Faders move to target position
+        │
+        ▼
+   Fader ADC reads new position
+   Closes feedback loop
+```
+
+### Motor Input Format
+
+**Motors respond to the SAME CCs as fader output:**
+
+| Motor | MSB CC | Decimal | LSB CC | Decimal | Purpose |
+|-------|--------|---------|--------|---------|---------|
+| 1 | 0x00 | 0 | 0x20 | 32 | Motor 1 control |
+| 2 | 0x01 | 1 | 0x21 | 33 | Motor 2 control |
+| 3 | 0x02 | 2 | 0x22 | 34 | Motor 3 control |
+| 4 | 0x03 | 3 | 0x23 | 35 | Motor 4 control |
+| 5 | 0x04 | 4 | 0x24 | 36 | Motor 5 control |
+| 6 | 0x05 | 5 | 0x25 | 37 | Motor 6 control |
+| 7 | 0x06 | 6 | 0x26 | 38 | Motor 7 control |
+| 8 | 0x07 | 7 | 0x27 | 39 | Motor 8 control |
+
+### Motor Protocol
+
+**DAW sends same 14-bit format as fader input:**
+
+```
+B0 [MSB_CC] [Value_MSB]    ← Motor target position (coarse)
+B0 [LSB_CC] [Value_LSB]    ← Motor target position (fine)
+```
+
+**Example: Move Motor 1 to 75% position**
+
+```
+B0 00 60    ← CC 0x00, value 0x60 (96 of 127 ≈ 75%)
+B0 20 00    ← CC 0x20, value 0x00 (fine tune)
+
+Result: Motor 1 moves fader physically to ~75%
+```
+
+### Feedback Loop Operation
+
+1. **User moves Fader 1** physically on hardware
+   - ADC reads position
+   - Firmware sends: `B0 00 40` (50% position)
+   - DAW receives and updates volume control
+
+2. **DAW moves volume fader in software** (e.g., to 75%)
+   - DAW sends back: `B0 00 60`
+   - Motormix firmware receives CC
+   - Motor 1 activates and moves physical fader to 75%
+   - ADC confirms position matches
+
+3. **Loop closes** - hardware and software in sync
+
+### Motor Characteristics
+
+- **Bidirectional:** Faders move in both directions
+- **Synchronized:** Both fader position and motor feedback use same CCs
+- **14-bit resolution:** Full 14-bit position range (0-16,383)
+- **Real-time:** Motors respond immediately to incoming CC messages
 
 ---
 
