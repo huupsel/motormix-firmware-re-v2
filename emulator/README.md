@@ -1,6 +1,6 @@
 # Motor Mix Emulator
 
-A Python-based hardware emulator for the Elektron Motor Mix controller with full macOS MIDI support.
+A Python-based hardware emulator for the CM Labs Motor Mix controller with full macOS MIDI support.
 
 ## Features
 
